@@ -4,5 +4,6 @@
 .cache
 
 build
+builddir
 dist
 node_modules

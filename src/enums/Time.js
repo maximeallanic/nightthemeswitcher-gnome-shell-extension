@@ -3,12 +3,11 @@
 
 /**
  * Times.
- *
  * @readonly
  * @enum {string}
  */
 export const Time = {
-    UNKNOWN: 'unknown',
-    DAY: 'day',
-    NIGHT: 'night',
+  UNKNOWN: "unknown",
+  DAY: "day",
+  NIGHT: "night",
 };

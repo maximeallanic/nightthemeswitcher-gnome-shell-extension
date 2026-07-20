@@ -20,7 +20,6 @@ Extension info:
 
 ## Description of the problem
 
-
 ## Steps to reproduce
 
 1.

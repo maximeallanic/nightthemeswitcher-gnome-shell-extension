@@ -8,9 +8,9 @@ configure_file(
     'DNS': DNS,
     'UUID': UUID,
     'VERSION': meson.project_version(),
-    'BUILD_TYPE': get_option('buildtype')
+    'BUILD_TYPE': get_option('buildtype'),
   },
-  install_dir: INSTALL_DIR
+  install_dir: INSTALL_DIR,
 )
 
 main = [
@@ -56,6 +56,6 @@ if (get_option('pack'))
     meson.project_source_root() / 'build-aux' / 'pack.sh',
     zip_exe.full_path(),
     UUID,
-    meson.project_source_root() / get_option('packdir')
+    meson.project_source_root() / get_option('packdir'),
   )
 endif

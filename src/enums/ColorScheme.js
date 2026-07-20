@@ -3,12 +3,11 @@
 
 /**
  * Color Schemes.
- *
  * @readonly
  * @enum {string}
  */
 export const ColorScheme = {
-    DEFAULT: 'default',
-    PREFER_DARK: 'prefer-dark',
-    PREFER_LIGHT: 'prefer-night',
+  DEFAULT: "default",
+  PREFER_DARK: "prefer-dark",
+  PREFER_LIGHT: "prefer-night",
 };

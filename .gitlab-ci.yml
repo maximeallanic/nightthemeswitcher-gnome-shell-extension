@@ -47,9 +47,19 @@ lint:
   interruptible: true
   rules:
     - changes:
-      - src/**/*.js
+        - src/**/*.js
   script:
     - npm run test-lint
+
+style:
+  extends: .node
+  stage: check
+  interruptible: true
+  rules:
+    - changes:
+        - src/**/*.js
+  script:
+    - npm run test-style
 
 reuse:
   image:
@@ -65,6 +75,8 @@ extension:
   interruptible: true
   needs:
     - job: lint
+      optional: true
+    - job: style
       optional: true
     - reuse
   image: debian:stable-slim
@@ -147,7 +159,7 @@ pages:
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
       changes:
-      - website/**/*
+        - website/**/*
   artifacts:
     paths:
       - public
