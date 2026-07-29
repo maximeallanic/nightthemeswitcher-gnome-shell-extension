@@ -1,11 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-SPDX-FileCopyrightText: Night Theme Switcher Contributors
-SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Jakub Steiner
+SPDX-License-Identifier: CC0-1.0
 -->
-<svg width="16" height="16" version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m3 11c0 1.6509 1.3491 3 3 3v-1c-1.1105 0-2-0.88951-2-2h-1z"/>
- <path d="m10 2v1c1.1105 0 2 0.88951 2 2h1c0-1.6509-1.3491-3-3-3z"/>
- <path d="m2 0c-1.108 0-2 0.892-2 2v6c0 1.108 0.892 2 2 2h4v-2l-0.33398-1h-2.332l-0.33398 1h-1l2-6h1l1.4668 4.4023c0.53433-0.84006 1.4736-1.4023 2.5332-1.4023v-3c0-1.108-0.892-2-2-2h-5zm2.5 3.5-0.83398 2.5h1.668l-0.83398-2.5z"/>
- <path d="m9 6c-1.108 0-2 0.892-2 2v6c0 1.108 0.892 2 2 2h5c1.108 0 2-0.892 2-2v-6c0-1.108-0.892-2-2-2zm2 2h1v1h2v1h-0.53906c-0.15383 0.98264-0.74444 1.7805-1.3945 2.3926 0.79475 0.45608 1.5312 0.61719 1.5312 0.61719a0.5 0.5 0 0 1 0.39258 0.58789 0.5 0.5 0 0 1-0.58789 0.39258s-1.0838-0.19928-2.168-0.91797c-0.81221 0.5775-1.5371 0.88672-1.5371 0.88672a0.5 0.5 0 0 1-0.65625-0.26172 0.5 0.5 0 0 1 0.26172-0.65625s0.50729-0.21982 1.1211-0.625c-0.33276-0.3295-0.63597-0.72311-0.87109-1.1934a0.5 0.5 0 0 1 0.22461-0.66992 0.5 0.5 0 0 1 0.38086-0.02734 0.5 0.5 0 0 1 0.28906 0.25195c0.20204 0.40409 0.48152 0.74022 0.79102 1.0195 0.55892-0.49663 1.0381-1.1094 1.2012-1.7969h-3.4395v-1h2z"/>
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="https://www.gtk.org/grappa" xmlns:ns3="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" ns1:version="1" ns1:state="outline" ns1:state-names="outline empty" viewBox="0 0 16 16" preserveAspectRatio="xMidYMid meet" gpa:state="outline" ns0:state="outline" xmlns="http://www.w3.org/2000/svg">
+  <title>translate</title>
+  <defs id="defs1" fill="url(&quot;#gpa:foreground&quot;) rgb(0,0,0)" stroke="none" class="foreground foreground-fill foreground-fill" ns1:states="none" ns1:animation-repeat="0" ns1:animation-segment="0" style="--darkreader-inline-stroke: none;" data-darkreader-inline-stroke=""></defs>
+  <path id="stroke" opacity="1" fill="none" stroke="url(&quot;#gpa:foreground&quot;) rgb(0,0,0)" stroke-opacity="1" stroke-width="1.100" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4" d="M 13 3 L 3 3 C 1.89543045 3, 1 3.89543056, 1 5 L 1 11 C 1 12.1045694, 1.89543045 13, 3 13 L 13 13 C 14.1045694 13, 15 12.1045694, 15 11 L 15 5 C 15 3.89543056, 14.1045694 3, 13 3 Z" class="transparent-fill foreground-stroke foreground-stroke transparent-fill" ns1:states="outline" ns1:stroke-minwidth="25%" ns1:stroke-maxwidth="150%" data-stroke-mid="2.0" data-stroke-min="0.5" data-stroke-max="3.0"></path>
+  <path id="path6" opacity="1" fill="none" stroke="url(&quot;#gpa:foreground&quot;) rgb(0,0,0)" stroke-opacity="1" stroke-width="0.550" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4" stroke-dasharray="none" d="M 3.85530186 9.49272537 L 7.0927453 9.49272537 M 3.49164438 10.4749336 L 5.44228411 5.52030945 L 7.4709487 10.4749336 M 10.5241385 8.51034451 C 11.0474243 9.35591984, 11.6685247 10.0867987, 12.5517244 10.5103455 M 11.027586 6.51034498 L 11 5.55862093 M 9.51724148 6.51034498 L 12.5379314 6.51034498 Q 12.2206898 10.4965515, 9.53103447 10.5103455" class="transparent-fill foreground-stroke foreground-stroke transparent-fill" ns1:states="outline" ns1:stroke-minwidth="25%" ns1:stroke-maxwidth="200%" data-stroke-mid="1.0" data-stroke-min="0.25" data-stroke-max="2.0"></path>
+  <metadata>
+    <rdf:rdf>
+      <work>
+        <license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+        <dc:subject>
+          <rdf:bag>
+            <rdf:li>translate language</rdf:li>
+          </rdf:bag>
+        </dc:subject>
+        <dc:creator>
+          <agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </agent>
+        </dc:creator>
+      </work>
+    </rdf:rdf>
+  </metadata>
 </svg>

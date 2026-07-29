@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-SPDX-FileCopyrightText: Night Theme Switcher Contributors
-SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Jakub Steiner
+SPDX-License-Identifier: CC0-1.0
 -->
-<svg width="16" height="16" version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m2 0.99841c-1.108 0-2 0.892-2 2v10.001c0 1.108 0.892 2 2 2h12c1.108 0 2-0.892 2-2v-10.001c0-1.108-0.892-2-2-2zm1 2h10c0.554 0 1 0.446 1 1v8.0008c0 0.554-0.446 1-1 1h-10c-0.554 0-1-0.446-1-1v-8.0008c0-0.554 0.446-1 1-1z"/>
- <path d="m3 10v2h10v-4l-3-3-3 4-2-2z"/>
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="https://www.gtk.org/grappa" xmlns:ns3="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" ns1:version="1" ns1:state="outline" ns1:state-names="outline state1 empty" viewBox="0 0 16 16" preserveAspectRatio="xMidYMid meet" gpa:state="outline" ns0:state="outline" xmlns="http://www.w3.org/2000/svg">
+  <title>appearance</title>
+  <path id="display" fill="none" stroke="url(&quot;#gpa:foreground&quot;) rgb(0,0,0)" stroke-width="1.100" stroke-linecap="round" stroke-linejoin="round" d="M 4 15 L 12 15 M 15 6 L 15 11 C 15 12.1079998, 14.1079998 13, 13 13 L 3 13 C 1.89199996 13, 1 12.1079998, 1 11 L 1 4 C 1 2.89199996, 1.89199996 2, 3 2 L 7 2" class="transparent-fill foreground-stroke foreground-stroke transparent-fill" ns1:states="outline state1" ns1:stroke-minwidth="25%" ns1:stroke-maxwidth="150%" data-stroke-mid="2.0" data-stroke-min="0.5" data-stroke-max="3.0"></path>
+  <path id="outline" fill="none" stroke="url(&quot;#gpa:foreground&quot;) rgb(0,0,0)" stroke-width="1.100" stroke-linecap="round" stroke-linejoin="round" d="M 12 7 C 12 8.65685463, 10.6568546 10, 9 10 L 6 10 L 6 7 C 6 5.34314585, 7.34314585 4, 9 4 C 10.6568546 4, 12 5.34314585, 12 7 Z M 15 1 L 11.1213207 4.87867975" class="transparent-fill foreground-stroke foreground-stroke transparent-fill" ns1:states="outline" ns1:stroke-minwidth="25%" ns1:stroke-maxwidth="150%" data-stroke-mid="2.0" data-stroke-min="0.5" data-stroke-max="3.0"></path>
+  <metadata>
+    <rdf:rdf>
+      <work>
+        <license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+        <dc:subject>
+          <rdf:bag>
+            <rdf:li>brush display monitor preferences-desktop-appearance</rdf:li>
+          </rdf:bag>
+        </dc:subject>
+        <dc:creator>
+          <agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </agent>
+        </dc:creator>
+      </work>
+    </rdf:rdf>
+  </metadata>
 </svg>

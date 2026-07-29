@@ -1,10 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-SPDX-FileCopyrightText: Night Theme Switcher Contributors
-SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Jakub Steiner
+SPDX-License-Identifier: CC0-1.0
 -->
-<svg width="16" height="16" version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m8 0a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8zm0 2a6 6 0 0 1 6 6 6 6 0 0 1-6 6 6 6 0 0 1-6-6 6 6 0 0 1 6-6z"/>
- <rect transform="rotate(-45)" x="-.49864" y="10.81" width="5.5" height="1" rx=".5"/>
- <rect transform="rotate(30)" x="6.9285" y="2.4294" width="4.5" height="1" rx=".5" ry=".5"/>
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="https://www.gtk.org/grappa" xmlns:ns3="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" ns1:version="1" ns1:state-names="outline state4 empty" ns1:state="outline" viewBox="0 0 16 16" preserveAspectRatio="xMidYMid meet" gpa:state="outline" ns0:state="outline" xmlns="http://www.w3.org/2000/svg">
+  <title>sand-watch</title>
+  <path id="sand watch" fill="none" stroke="rgb(0,0,0)" stroke-opacity="1" stroke-width="1.100" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4" stroke-dasharray="none" stroke-dashoffset="22.5589" d="M 11 1 L 11 4 C 11 4.62474, 10.6878 5.20815, 10.1679 5.5547 L 8 7 L 8 8 L 10.1679 9.4453 C 10.6878 9.79185, 11 10.3753, 11 11 L 11 14 M 4 1 L 4 4 C 4 4.62474, 4.31223 5.20815, 4.83205 5.5547 L 7 7 L 7 8 L 4.83205 9.4453 C 4.31223 9.79185, 4 10.3753, 4 11 L 4 14 M 2 14 L 13 14 M 2 1 L 13 1" ns1:stroke-minwidth="25%" ns1:stroke-maxwidth="150%" class="transparent-fill foreground-stroke foreground-stroke" ns1:states="outline state4" data-stroke-mid="2.0" data-stroke-min="0.5" data-stroke-max="3.0" style="--darkreader-inline-stroke: var(--darkreader-text-000000, #e8e6e3);" data-darkreader-inline-stroke=""></path>
+  <metadata>
+    <rdf:rdf>
+      <work>
+        <license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+        <dc:creator>
+          <agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:bag>
+            <rdf:li>adw clock sand watch clock-timer hourglass libadwaita</rdf:li>
+          </rdf:bag>
+        </dc:subject>
+      </work>
+    </rdf:rdf>
+  </metadata>
 </svg>
