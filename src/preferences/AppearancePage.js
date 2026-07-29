@@ -5,12 +5,12 @@ import Adw from "gi://Adw";
 import Gio from "gi://Gio";
 import GObject from "gi://GObject";
 
-export class BackgroundsPage extends Adw.PreferencesPage {
+export class AppearancePage extends Adw.PreferencesPage {
   static {
     GObject.registerClass(
       {
-        GTypeName: "BackgroundsPage",
-        Template: "resource:///org/gnome/Shell/Extensions/nightthemeswitcher/preferences/ui/BackgroundsPage.ui",
+        GTypeName: "AppearancePage",
+        Template: "resource:///org/gnome/Shell/Extensions/nightthemeswitcher/preferences/ui/AppearancePage.ui",
         InternalChildren: ["day_button", "night_button"],
       },
       this,

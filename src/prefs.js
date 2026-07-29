@@ -31,7 +31,7 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
 
     // Dynamically import all classes
     const { BackgroundButton } = await import("./preferences/BackgroundButton.js");
-    const { BackgroundsPage } = await import("./preferences/BackgroundsPage.js");
+    const { AppearancePage } = await import("./preferences/AppearancePage.js");
     const { CommandsPage } = await import("./preferences/CommandsPage.js");
     const { ContributePage } = await import("./preferences/ContributePage.js");
     const { SchedulePage } = await import("./preferences/SchedulePage.js");
@@ -40,7 +40,7 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
 
     // Make sure all GObjects are registered
     GObject.type_ensure(BackgroundButton);
-    GObject.type_ensure(BackgroundsPage);
+    GObject.type_ensure(AppearancePage);
     GObject.type_ensure(CommandsPage);
     GObject.type_ensure(ContributePage);
     GObject.type_ensure(SchedulePage);
@@ -50,7 +50,7 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     // Add all pages
     [
       new SchedulePage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.time`) }),
-      new BackgroundsPage(),
+      new AppearancePage(),
       new CommandsPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.commands`) }),
       new ContributePage(),
     ].forEach((page) => window.add(page));

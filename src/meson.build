@@ -32,8 +32,8 @@ modules = [
   'modules/Timer.js',
 ]
 preferences = [
+  'preferences/AppearancePage.js',
   'preferences/BackgroundButton.js',
-  'preferences/BackgroundsPage.js',
   'preferences/CommandsPage.js',
   'preferences/ContributePage.js',
   'preferences/SchedulePage.js',

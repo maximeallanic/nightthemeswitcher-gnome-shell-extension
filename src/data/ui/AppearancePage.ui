@@ -4,10 +4,10 @@ SPDX-FileCopyrightText: Night Theme Switcher Contributors
 SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <interface domain="nightthemeswitcher@romainvigier.fr">
-  <template class="BackgroundsPage" parent="AdwPreferencesPage">
-    <property name="name">backgrounds</property>
-    <property name="title" translatable="yes">Backgrounds</property>
-    <property name="icon-name">nightthemeswitcher-backgrounds-symbolic</property>
+  <template class="AppearancePage" parent="AdwPreferencesPage">
+    <property name="name">appearance</property>
+    <property name="title" translatable="yes">Appearance</property>
+    <property name="icon-name">nightthemeswitcher-appearance-symbolic</property>
     <child>
       <object class="AdwPreferencesGroup">
         <property name="description" translatable="yes">Background switching is handled by the Shell, these settings allow you to change the images it uses.</property>
