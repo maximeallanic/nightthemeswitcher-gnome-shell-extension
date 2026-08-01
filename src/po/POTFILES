@@ -6,26 +6,32 @@ src/prefs.js
 
 src/data/org.gnome.shell.extensions.nightthemeswitcher.gschema.xml
 
+src/data/ui/AppearanceChooser.ui
+src/data/ui/AppearancePage.ui
 src/data/ui/BackgroundButton.ui
-src/data/ui/BackgroundsPage.ui
 src/data/ui/CommandsPage.ui
 src/data/ui/ContributePage.ui
-src/data/ui/SchedulePage.ui
 src/data/ui/ShortcutButton.ui
 src/data/ui/TimeChooser.ui
+src/data/ui/TweaksPage.ui
 
+src/enums/AccentColor.js
 src/enums/ColorScheme.js
 src/enums/Time.js
 
+src/modules/AccentColorSwitcher.js
 src/modules/ColorSchemeSwitcher.js
 src/modules/CommandsSwitcher.js
 src/modules/Switcher.js
 src/modules/Timer.js
 
+src/preferences/AppearanceChooser.js
+src/preferences/AppearancePage.js
+src/preferences/AppearancePreview.js
 src/preferences/BackgroundButton.js
-src/preferences/BackgroundsPage.js
+src/preferences/ColorChooser.js
 src/preferences/CommandsPage.js
 src/preferences/ContributePage.js
-src/preferences/SchedulePage.js
 src/preferences/ShortcutButton.js
 src/preferences/TimeChooser.js
+src/preferences/TweaksPage.js
