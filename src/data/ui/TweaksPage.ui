@@ -4,10 +4,10 @@ SPDX-FileCopyrightText: Night Theme Switcher Contributors
 SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <interface domain="nightthemeswitcher@romainvigier.fr">
-  <template class="SchedulePage" parent="AdwPreferencesPage">
-    <property name="name">schedule</property>
-    <property name="title" translatable="yes">Schedule</property>
-    <property name="icon-name">nightthemeswitcher-schedule-symbolic</property>
+  <template class="TweaksPage" parent="AdwPreferencesPage">
+    <property name="name">tweaks</property>
+    <property name="title" translatable="yes">Tweaks</property>
+    <property name="icon-name">nightthemeswitcher-tweaks-symbolic</property>
     <child>
       <object class="AdwPreferencesGroup">
         <child>

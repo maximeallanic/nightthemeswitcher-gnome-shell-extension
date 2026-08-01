@@ -13,15 +13,15 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-appearance-symbolic.svg">icons/appearance-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-commands-symbolic.svg">icons/commands-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-contribute-symbolic.svg">icons/contribute-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-schedule-symbolic.svg">icons/schedule-symbolic.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-tweaks-symbolic.svg">icons/tweaks-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/AppearanceChooser.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/AppearancePage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/BackgroundButton.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/CommandsPage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/ContributePage.ui</file>
-    <file compressed="true" preprocess="xml-stripblanks">ui/SchedulePage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/ShortcutButton.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/TimeChooser.ui</file>
+    <file compressed="true" preprocess="xml-stripblanks">ui/TweaksPage.ui</file>
     <file compressed="true">style.css</file>
   </gresource>
 </gresources>

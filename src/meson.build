@@ -41,9 +41,9 @@ preferences = [
   'preferences/ColorChooser.js',
   'preferences/CommandsPage.js',
   'preferences/ContributePage.js',
-  'preferences/SchedulePage.js',
   'preferences/ShortcutButton.js',
   'preferences/TimeChooser.js',
+  'preferences/TweaksPage.js',
 ]
 
 install_data(main, install_dir: INSTALL_DIR)

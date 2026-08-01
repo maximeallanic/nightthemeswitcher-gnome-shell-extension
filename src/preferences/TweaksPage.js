@@ -5,12 +5,12 @@ import Adw from "gi://Adw";
 import Gio from "gi://Gio";
 import GObject from "gi://GObject";
 
-export class SchedulePage extends Adw.PreferencesPage {
+export class TweaksPage extends Adw.PreferencesPage {
   static {
     GObject.registerClass(
       {
-        GTypeName: "SchedulePage",
-        Template: "resource:///org/gnome/Shell/Extensions/nightthemeswitcher/preferences/ui/SchedulePage.ui",
+        GTypeName: "TweaksPage",
+        Template: "resource:///org/gnome/Shell/Extensions/nightthemeswitcher/preferences/ui/TweaksPage.ui",
         InternalChildren: [
           "manual_schedule_switch",
           "keyboard_shortcut_button",

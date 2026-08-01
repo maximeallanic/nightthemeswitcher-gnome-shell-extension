@@ -47,9 +47,9 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     const { ColorChooser } = await import("./preferences/ColorChooser.js");
     const { CommandsPage } = await import("./preferences/CommandsPage.js");
     const { ContributePage } = await import("./preferences/ContributePage.js");
-    const { SchedulePage } = await import("./preferences/SchedulePage.js");
     const { ShortcutButton } = await import("./preferences/ShortcutButton.js");
     const { TimeChooser } = await import("./preferences/TimeChooser.js");
+    const { TweaksPage } = await import("./preferences/TweaksPage.js");
 
     // Make sure all GObjects are registered
     GObject.type_ensure(AppearanceChooser);
@@ -59,18 +59,18 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     GObject.type_ensure(ColorChooser);
     GObject.type_ensure(CommandsPage);
     GObject.type_ensure(ContributePage);
-    GObject.type_ensure(SchedulePage);
     GObject.type_ensure(ShortcutButton);
     GObject.type_ensure(TimeChooser);
+    GObject.type_ensure(TweaksPage);
 
     // Add all pages
     [
-      new SchedulePage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.time`) }),
       new AppearancePage({
         accentColorSettings: this.getSettings(`${this.metadata["settings-schema"]}.accent-color`),
         colorSchemeSettings: this.getSettings(`${this.metadata["settings-schema"]}.color-scheme`),
       }),
       new CommandsPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.commands`) }),
+      new TweaksPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.time`) }),
       new ContributePage(),
     ].forEach((page) => window.add(page));
   }
