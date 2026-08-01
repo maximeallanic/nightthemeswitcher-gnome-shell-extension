@@ -7,6 +7,7 @@ import { Extension } from "resource:///org/gnome/shell/extensions/extension.js";
 
 import * as debug from "./debug.js";
 
+import { AccentColorSwitcher } from "./modules/AccentColorSwitcher.js";
 import { ColorSchemeSwitcher } from "./modules/ColorSchemeSwitcher.js";
 import { CommandsSwitcher } from "./modules/CommandsSwitcher.js";
 import { Timer } from "./modules/Timer.js";
@@ -21,9 +22,12 @@ export default class NightThemeSwitcher extends Extension {
 
     const timer = new Timer();
 
-    [timer, new ColorSchemeSwitcher({ timer }), new CommandsSwitcher({ timer })].forEach((module) =>
-      this.#modules.push(module),
-    );
+    [
+      timer,
+      new AccentColorSwitcher({ timer }),
+      new ColorSchemeSwitcher({ timer }),
+      new CommandsSwitcher({ timer }),
+    ].forEach((module) => this.#modules.push(module));
 
     this.#modules.forEach((module) => module.enable());
 

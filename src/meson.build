@@ -26,6 +26,7 @@ icons = [
   'data/icons/nightthemeswitcher-symbolic.svg',
 ]
 modules = [
+  'modules/AccentColorSwitcher.js',
   'modules/ColorSchemeSwitcher.js',
   'modules/CommandsSwitcher.js',
   'modules/Switcher.js',
