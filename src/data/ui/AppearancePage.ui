@@ -10,29 +10,44 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <property name="icon-name">nightthemeswitcher-appearance-symbolic</property>
     <child>
       <object class="AdwPreferencesGroup">
-        <property name="description" translatable="yes">Background switching is handled by the Shell, these settings allow you to change the images it uses.</property>
         <child>
-          <object class="AdwActionRow">
-            <property name="title" translatable="yes">Day background</property>
-            <property name="activatable-widget">day_button</property>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="spacing">24</property>
             <child>
-              <object class="BackgroundButton" id="day_button">
-                <property name="margin-top">12</property>
-                <property name="margin-bottom">12</property>
-                <property name="valign">center</property>
+              <object class="AdwInlineViewSwitcher">
+                <property name="stack">stack</property>
               </object>
             </child>
-          </object>
-        </child>
-        <child>
-          <object class="AdwActionRow">
-            <property name="title" translatable="yes">Night background</property>
-            <property name="activatable-widget">night_button</property>
             <child>
-              <object class="BackgroundButton" id="night_button">
-                <property name="margin-top">12</property>
-                <property name="margin-bottom">12</property>
-                <property name="valign">center</property>
+              <object class="AdwViewStack" id="stack">
+                <property name="enable-transitions">True</property>
+                <child>
+                  <object class="AdwViewStackPage">
+                    <property name="name">day</property>
+                    <property name="title" translatable="yes">Day</property>
+                    <property name="child">
+                      <object class="AppearanceChooser" id="day_appearance_chooser"/>
+                    </property>
+                  </object>
+                </child>
+                <child>
+                  <object class="AdwViewStackPage">
+                    <property name="name">night</property>
+                    <property name="title" translatable="yes">Night</property>
+                    <property name="child">
+                      <object class="AppearanceChooser" id="night_appearance_chooser"/>
+                    </property>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child>
+              <object class="GtkLabel">
+                <style>
+                  <class name="dimmed"/>
+                </style>
+                <property name="label" translatable="yes">Settings are applied when the extension is enabled.</property>
               </object>
             </child>
           </object>

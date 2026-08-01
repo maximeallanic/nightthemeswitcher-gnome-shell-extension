@@ -11,17 +11,39 @@ export class AppearancePage extends Adw.PreferencesPage {
       {
         GTypeName: "AppearancePage",
         Template: "resource:///org/gnome/Shell/Extensions/nightthemeswitcher/preferences/ui/AppearancePage.ui",
-        InternalChildren: ["day_button", "night_button"],
+        InternalChildren: ["day_appearance_chooser", "night_appearance_chooser"],
       },
       this,
     );
   }
 
-  constructor({ ...params } = {}) {
+  constructor({ accentColorSettings, colorSchemeSettings, ...params } = {}) {
     super(params);
-    const settings = new Gio.Settings({ schema: "org.gnome.desktop.background" });
+    const backgroundSettings = new Gio.Settings({ schema: "org.gnome.desktop.background" });
+    const interfaceSettings = new Gio.Settings({ schema: "org.gnome.desktop.interface" });
 
-    settings.bind("picture-uri", this._day_button, "uri", Gio.SettingsBindFlags.DEFAULT);
-    settings.bind("picture-uri-dark", this._night_button, "uri", Gio.SettingsBindFlags.DEFAULT);
+    if (accentColorSettings.get_string("day") === "unset")
+      accentColorSettings.set_string("day", interfaceSettings.get_string("accent-color"));
+    if (accentColorSettings.get_string("night") === "unset")
+      accentColorSettings.set_string("night", interfaceSettings.get_string("accent-color"));
+
+    accentColorSettings.bind("day", this._day_appearance_chooser, "accent-color", Gio.SettingsBindFlags.DEFAULT);
+    accentColorSettings.bind("night", this._night_appearance_chooser, "accent-color", Gio.SettingsBindFlags.DEFAULT);
+
+    colorSchemeSettings.bind("day", this._day_appearance_chooser, "color-scheme", Gio.SettingsBindFlags.DEFAULT);
+    colorSchemeSettings.bind("night", this._night_appearance_chooser, "color-scheme", Gio.SettingsBindFlags.DEFAULT);
+
+    backgroundSettings.bind(
+      "picture-uri",
+      this._day_appearance_chooser,
+      "background-uri",
+      Gio.SettingsBindFlags.DEFAULT,
+    );
+    backgroundSettings.bind(
+      "picture-uri-dark",
+      this._night_appearance_chooser,
+      "background-uri",
+      Gio.SettingsBindFlags.DEFAULT,
+    );
   }
 }

@@ -5,6 +5,8 @@ SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <gresources>
   <gresource prefix="/org/gnome/Shell/Extensions/nightthemeswitcher/preferences">
+    <file compressed="true" preprocess="xml-stripblanks">assets/preview-window-dark.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks">assets/preview-window-light.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-code-symbolic.svg">icons/code-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-translate-symbolic.svg">icons/translate-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/apps/nightthemeswitcher-symbolic.svg">icons/nightthemeswitcher-symbolic.svg</file>
@@ -12,6 +14,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-commands-symbolic.svg">icons/commands-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-contribute-symbolic.svg">icons/contribute-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-schedule-symbolic.svg">icons/schedule-symbolic.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks">ui/AppearanceChooser.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/AppearancePage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/BackgroundButton.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/CommandsPage.ui</file>
@@ -19,5 +22,6 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <file compressed="true" preprocess="xml-stripblanks">ui/SchedulePage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/ShortcutButton.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/TimeChooser.ui</file>
+    <file compressed="true">style.css</file>
   </gresource>
 </gresources>

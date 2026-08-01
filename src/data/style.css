@@ -1,0 +1,59 @@
+/*
+SPDX-FileCopyrightText: Night Theme Switcher Contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+*/
+
+color-chooser button {
+  min-width: 22px;
+  min-height: 22px;
+  margin: 3px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  outline: 3px solid transparent;
+  outline-offset: 3px;
+}
+
+color-chooser button:focus {
+  outline-color: alpha(var(--accent-color), 0.5);
+}
+
+color-chooser button:checked {
+  outline-color: var(--accent-color);
+}
+
+color-chooser button.blue {
+  --accent-color: var(--accent-blue);
+}
+
+color-chooser button.green {
+  --accent-color: var(--accent-green);
+}
+
+color-chooser button.orange {
+  --accent-color: var(--accent-orange);
+}
+
+color-chooser button.red {
+  --accent-color: var(--accent-red);
+}
+
+color-chooser button.pink {
+  --accent-color: var(--accent-pink);
+}
+
+color-chooser button.purple {
+  --accent-color: var(--accent-purple);
+}
+
+color-chooser button.slate {
+  --accent-color: var(--accent-slate);
+}
+
+color-chooser button.teal {
+  --accent-color: var(--accent-teal);
+}
+
+color-chooser button.yellow {
+  --accent-color: var(--accent-yellow);
+}

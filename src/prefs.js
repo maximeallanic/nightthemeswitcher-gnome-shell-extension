@@ -21,17 +21,30 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     const resource = Gio.Resource.load(GLib.build_filenamev([this.path, "resources", "preferences.gresource"]));
     Gio.resources_register(resource);
 
+    // Load stylesheet
+    const provider = new Gtk.CssProvider();
+    provider.load_from_resource("/org/gnome/Shell/Extensions/nightthemeswitcher/preferences/style.css");
+    Gtk.StyleContext.add_provider_for_display(
+      Gdk.Display.get_default(),
+      provider,
+      Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION,
+    );
+
     // Load icons
     const iconTheme = Gtk.IconTheme.get_for_display(Gdk.Display.get_default());
     iconTheme.add_resource_path("/org/gnome/Shell/Extensions/nightthemeswitcher/preferences/icons");
 
     // Set window properties
     window.search_enabled = true;
+    window.set_size_request(420, 320);
     window.set_default_size(500, 630);
 
     // Dynamically import all classes
-    const { BackgroundButton } = await import("./preferences/BackgroundButton.js");
+    const { AppearanceChooser } = await import("./preferences/AppearanceChooser.js");
     const { AppearancePage } = await import("./preferences/AppearancePage.js");
+    const { AppearancePreview } = await import("./preferences/AppearancePreview.js");
+    const { BackgroundButton } = await import("./preferences/BackgroundButton.js");
+    const { ColorChooser } = await import("./preferences/ColorChooser.js");
     const { CommandsPage } = await import("./preferences/CommandsPage.js");
     const { ContributePage } = await import("./preferences/ContributePage.js");
     const { SchedulePage } = await import("./preferences/SchedulePage.js");
@@ -39,8 +52,11 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     const { TimeChooser } = await import("./preferences/TimeChooser.js");
 
     // Make sure all GObjects are registered
-    GObject.type_ensure(BackgroundButton);
+    GObject.type_ensure(AppearanceChooser);
     GObject.type_ensure(AppearancePage);
+    GObject.type_ensure(AppearancePreview);
+    GObject.type_ensure(BackgroundButton);
+    GObject.type_ensure(ColorChooser);
     GObject.type_ensure(CommandsPage);
     GObject.type_ensure(ContributePage);
     GObject.type_ensure(SchedulePage);
@@ -50,7 +66,10 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     // Add all pages
     [
       new SchedulePage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.time`) }),
-      new AppearancePage(),
+      new AppearancePage({
+        accentColorSettings: this.getSettings(`${this.metadata["settings-schema"]}.accent-color`),
+        colorSchemeSettings: this.getSettings(`${this.metadata["settings-schema"]}.color-scheme`),
+      }),
       new CommandsPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.commands`) }),
       new ContributePage(),
     ].forEach((page) => window.add(page));

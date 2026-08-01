@@ -9,5 +9,5 @@
 export const ColorScheme = {
   DEFAULT: "default",
   PREFER_DARK: "prefer-dark",
-  PREFER_LIGHT: "prefer-night",
+  PREFER_LIGHT: "prefer-light",
 };

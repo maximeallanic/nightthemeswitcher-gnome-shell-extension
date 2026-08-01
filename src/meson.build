@@ -19,6 +19,7 @@ main = [
   'prefs.js',
 ]
 enums = [
+  'enums/AccentColor.js',
   'enums/ColorScheme.js',
   'enums/Time.js',
 ]
@@ -33,8 +34,11 @@ modules = [
   'modules/Timer.js',
 ]
 preferences = [
+  'preferences/AppearanceChooser.js',
   'preferences/AppearancePage.js',
+  'preferences/AppearancePreview.js',
   'preferences/BackgroundButton.js',
+  'preferences/ColorChooser.js',
   'preferences/CommandsPage.js',
   'preferences/ContributePage.js',
   'preferences/SchedulePage.js',

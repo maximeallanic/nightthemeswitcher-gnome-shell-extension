@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: Night Theme Switcher Contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<svg width="160" height="120" version="1.1" viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <filter id="filter12" x="-.0586" y="-.082" width="1.12" height="1.18" color-interpolation-filters="sRGB">
+   <feFlood flood-color="rgb(0,0,0)" flood-opacity=".2" in="SourceGraphic" result="flood"/>
+   <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="3.000000"/>
+   <feOffset dx="0.000000" dy="2.000000" in="blur" result="offset"/>
+   <feComposite in="flood" in2="offset" operator="in" result="comp1"/>
+   <feComposite in="SourceGraphic" in2="comp1" result="comp2"/>
+  </filter>
+ </defs>
+ <rect x="10" y="10" width="140" height="100" rx="6" ry="6" fill="#fafafb" filter="url(#filter12)" stroke="#000006" stroke-opacity=".12" stroke-width="2" style="paint-order:markers stroke fill"/>
+ <rect x="10" y="10" width="140" height="20" rx="6" ry="6" fill="#fff"/>
+ <rect x="10" y="20" width="140" height="10" fill="#fff"/>
+ <rect x="10" y="30" width="140" height="1" fill="#000006" fill-opacity=".12"/>
+</svg>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: Night Theme Switcher Contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<interface domain="nightthemeswitcher@romainvigier.fr">
+  <template class="AppearanceChooser" parent="GtkWidget">
+    <property name="layout-manager">
+      <object class="GtkBoxLayout">
+        <property name="orientation">vertical</property>
+        <property name="spacing">24</property>
+      </object>
+    </property>
+    <child>
+      <object class="AppearancePreview">
+        <binding name="accent-color">
+          <lookup name="accent-color" type="AppearanceChooser"/>
+        </binding>
+        <binding name="background-uri">
+          <lookup name="background-uri" type="AppearanceChooser"/>
+        </binding>
+        <binding name="color-scheme">
+          <lookup name="color-scheme" type="AppearanceChooser"/>
+        </binding>
+      </object>
+    </child>
+    <child>
+      <object class="AdwPreferencesGroup">
+        <child>
+          <object class="AdwActionRow">
+            <property name="title" translatable="yes">Style</property>
+            <child>
+              <object class="AdwToggleGroup">
+                <style>
+                  <class name="flat"/>
+                  <class name="round"/>
+                </style>
+                <property name="valign">center</property>
+                <property name="active-name" bind-source="AppearanceChooser" bind-property="color-scheme" bind-flags="bidirectional"/>
+                <child>
+                  <object class="AdwToggle">
+                    <property name="name">prefer-light</property>
+                    <property name="label" translatable="yes">Light</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="AdwToggle">
+                    <property name="name">default</property>
+                    <property name="label" translatable="yes">Default</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="AdwToggle">
+                    <property name="name">prefer-dark</property>
+                    <property name="label" translatable="yes">Dark</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="AdwActionRow">
+            <property name="title" translatable="yes">Accent color</property>
+            <child>
+              <object class="ColorChooser">
+                <property name="halign">center</property>
+                <property name="valign">center</property>
+                <property name="margin-top">6</property>
+                <property name="margin-bottom">6</property>
+                <property name="active-color" bind-source="AppearanceChooser" bind-property="accent-color" bind-flags="bidirectional"/>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="AdwActionRow">
+            <property name="title" translatable="yes">Background</property>
+            <property name="activatable-widget">background_button</property>
+            <child>
+              <object class="BackgroundButton" id="background_button">
+                <property name="valign">center</property>
+                <property name="uri" bind-source="AppearanceChooser" bind-property="background-uri" bind-flags="bidirectional"/>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface>

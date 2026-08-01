@@ -4,6 +4,18 @@ SPDX-FileCopyrightText: Night Theme Switcher Contributors
 SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <schemalist gettext-domain="nightthemeswitcher@romainvigier.fr">
+  <enum id="org.gnome.shell.extensions.nightthemeswitcher.accent-color-enum">
+    <value nick="unset" value="0"/>
+    <value nick="blue" value="1"/>
+    <value nick="green" value="2"/>
+    <value nick="orange" value="3"/>
+    <value nick="red" value="4"/>
+    <value nick="pink" value="5"/>
+    <value nick="purple" value="6"/>
+    <value nick="slate" value="7"/>
+    <value nick="teal" value="8"/>
+    <value nick="yellow" value="9"/>
+  </enum>
   <enum id="org.gnome.shell.extensions.nightthemeswitcher.color-scheme-enum">
     <value nick="default" value="0"/>
     <value nick="prefer-dark" value="1"/>
@@ -57,6 +69,14 @@ SPDX-License-Identifier: GPL-3.0-or-later
     </key>
     <key name="night" enum="org.gnome.shell.extensions.nightthemeswitcher.color-scheme-enum">
       <default>"prefer-dark"</default>
+    </key>
+  </schema>
+  <schema id="org.gnome.shell.extensions.nightthemeswitcher.accent-color" path="/org/gnome/shell/extensions/nightthemeswitcher/accent-color/">
+    <key name="day" enum="org.gnome.shell.extensions.nightthemeswitcher.accent-color-enum">
+      <default>"unset"</default>
+    </key>
+    <key name="night" enum="org.gnome.shell.extensions.nightthemeswitcher.accent-color-enum">
+      <default>"unset"</default>
     </key>
   </schema>
 </schemalist>

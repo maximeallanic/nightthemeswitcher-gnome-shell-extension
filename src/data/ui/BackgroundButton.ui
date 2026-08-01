@@ -5,18 +5,22 @@ SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <interface domain="nightthemeswitcher@romainvigier.fr">
   <template class="BackgroundButton" parent="GtkButton">
-    <property name="tooltip-text" translatable="yes">Change background</property>
     <signal name="clicked" handler="onClicked" swapped="no"/>
     <style>
       <class name="image-button"/>
     </style>
-    <child>
-      <object class="GtkPicture" id="thumbnail">
-        <property name="can-shrink">False</property>
-        <property name="width-request" bind-source="BackgroundButton" bind-property="thumb-width" bind-flags="sync-create"/>
-        <property name="height-request" bind-source="BackgroundButton" bind-property="thumb-height" bind-flags="sync-create"/>
+    <property name="tooltip-text" translatable="yes">Change background</property>
+    <property name="child">
+      <object class="AdwButtonContent">
+        <property name="icon-name">document-open-symbolic</property>
+        <property name="can-shrink">True</property>
+        <binding name="label">
+          <closure type="gchararray" function="_getBackgroundFileName">
+            <lookup name="uri" type="BackgroundButton"/>
+          </closure>
+        </binding>
       </object>
-    </child>
+    </property>
   </template>
   <object class="GtkFileDialog" id="file_dialog">
     <property name="modal">True</property>
