@@ -63,6 +63,19 @@ SPDX-License-Identifier: GPL-3.0-or-later
       <default>0</default>
     </key>
   </schema>
+  <schema id="org.gnome.shell.extensions.nightthemeswitcher.location" path="/org/gnome/shell/extensions/nightthemeswitcher/location/">
+    <key name="manual-location" type="b">
+      <default>false</default>
+    </key>
+    <key name="latitude" type="d">
+      <range min="-90" max="90"/>
+      <default>0</default>
+    </key>
+    <key name="longitude" type="d">
+      <range min="-180" max="180"/>
+      <default>0</default>
+    </key>
+  </schema>
   <schema id="org.gnome.shell.extensions.nightthemeswitcher.color-scheme" path="/org/gnome/shell/extensions/nightthemeswitcher/color-scheme/">
     <key name="day" enum="org.gnome.shell.extensions.nightthemeswitcher.color-scheme-enum">
       <default>"default"</default>

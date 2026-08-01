@@ -27,10 +27,11 @@ import { Time } from "../enums/Time.js";
  * forced the manual schedule in the preferences.
  */
 export class Timer extends GObject.Object {
-  #settings;
-  #colorSchemeSettings;
-  #interfaceSettings;
   #locationSettings;
+  #timeSettings;
+  #colorSchemeSettings;
+  #systemInterfaceSettings;
+  #systemLocationSettings;
   /** @type {Time | undefined} */
   #time;
 
@@ -57,10 +58,11 @@ export class Timer extends GObject.Object {
 
   constructor() {
     super();
-    this.#settings = NTS.getSettings(`${NTS.metadata["settings-schema"]}.time`);
+    this.#locationSettings = NTS.getSettings(`${NTS.metadata["settings-schema"]}.location`);
+    this.#timeSettings = NTS.getSettings(`${NTS.metadata["settings-schema"]}.time`);
     this.#colorSchemeSettings = NTS.getSettings(`${NTS.metadata["settings-schema"]}.color-scheme`);
-    this.#interfaceSettings = new Gio.Settings({ schema: "org.gnome.desktop.interface" });
-    this.#locationSettings = new Gio.Settings({ schema: "org.gnome.system.location" });
+    this.#systemInterfaceSettings = new Gio.Settings({ schema: "org.gnome.desktop.interface" });
+    this.#systemLocationSettings = new Gio.Settings({ schema: "org.gnome.system.location" });
   }
 
   enable() {
@@ -68,10 +70,13 @@ export class Timer extends GObject.Object {
     this.#cancellable = new Gio.Cancellable();
     this.#connectSettings();
     this.#trackTime();
-    if (this.#settings.get_boolean("manual-schedule")) {
+    if (this.#timeSettings.get_boolean("manual-schedule")) {
       debug.message("Using the manual schedule.");
+    } else if (this.#locationSettings.get_boolean("manual-location")) {
+      debug.message("Using the manual location.");
+      this.#trackSuntimes();
     } else {
-      debug.message("Using location.");
+      debug.message("Using system location.");
       this.#trackLocation();
       this.#trackSuntimes();
     }
@@ -116,7 +121,7 @@ export class Timer extends GObject.Object {
     debug.message(manual ? `Time manually set to ${time}.` : `Time changed to ${time}.`);
 
     const isMonitorFullscreen = layoutManager.monitors.some((monitor) => monitor.inFullscreen);
-    if (this.#settings.get_boolean("fullscreen-transition") || !isMonitorFullscreen) {
+    if (this.#timeSettings.get_boolean("fullscreen-transition") || !isMonitorFullscreen) {
       try {
         layoutManager.screenTransition.run();
       } catch {}
@@ -128,29 +133,37 @@ export class Timer extends GObject.Object {
   #connectSettings() {
     debug.message("Connecting Timer to settings...");
     this.#settingsConnections.push({
+      settings: this.#systemLocationSettings,
+      id: this.#systemLocationSettings.connect("changed::enabled", this.#onSystemLocationStateChanged.bind(this)),
+    });
+    this.#settingsConnections.push({
       settings: this.#locationSettings,
-      id: this.#locationSettings.connect("changed::enabled", this.#onLocationStateChanged.bind(this)),
+      id: this.#locationSettings.connect("changed::manual-location", this.#onManualLocationStateChanged.bind(this)),
     });
     this.#settingsConnections.push({
-      settings: this.#settings,
-      id: this.#settings.connect("changed::location", this.#onLocationSettingsChanged.bind(this)),
+      settings: this.#locationSettings,
+      id: this.#locationSettings.connect("changed::latitude", this.#onLocationChanged.bind(this)),
     });
     this.#settingsConnections.push({
-      settings: this.#settings,
-      id: this.#settings.connect("changed::manual-schedule", this.#onManualScheduleStateChanged.bind(this)),
+      settings: this.#locationSettings,
+      id: this.#locationSettings.connect("changed::longitude", this.#onLocationChanged.bind(this)),
     });
     this.#settingsConnections.push({
-      settings: this.#settings,
-      id: this.#settings.connect(
+      settings: this.#timeSettings,
+      id: this.#timeSettings.connect("changed::manual-schedule", this.#onManualScheduleStateChanged.bind(this)),
+    });
+    this.#settingsConnections.push({
+      settings: this.#timeSettings,
+      id: this.#timeSettings.connect(
         "changed::nightthemeswitcher-ondemand-keybinding",
         this.#onOndemandKeybindingChanged.bind(this),
       ),
     });
     // Only listen to the offset setting when not using a manual schedule
-    if (!this.#settings.get_boolean("manual-schedule")) {
+    if (!this.#timeSettings.get_boolean("manual-schedule")) {
       this.#settingsConnections.push({
-        settings: this.#settings,
-        id: this.#settings.connect("changed::offset", this.#onOffsetChanged.bind(this)),
+        settings: this.#timeSettings,
+        id: this.#timeSettings.connect("changed::offset", this.#onOffsetChanged.bind(this)),
       });
     }
   }
@@ -214,12 +227,12 @@ export class Timer extends GObject.Object {
   }
 
   #addKeybinding() {
-    this.#previousKeybinding = this.#settings.get_strv("nightthemeswitcher-ondemand-keybinding")[0];
-    if (!this.#settings.get_strv("nightthemeswitcher-ondemand-keybinding")[0]) return;
+    this.#previousKeybinding = this.#timeSettings.get_strv("nightthemeswitcher-ondemand-keybinding")[0];
+    if (!this.#timeSettings.get_strv("nightthemeswitcher-ondemand-keybinding")[0]) return;
     debug.message("Adding keybinding...");
     wm.addKeybinding(
       "nightthemeswitcher-ondemand-keybinding",
-      this.#settings,
+      this.#timeSettings,
       Meta.KeyBindingFlags.IGNORE_AUTOREPEAT,
       Shell.ActionMode.NORMAL | Shell.ActionMode.OVERVIEW,
       () => {
@@ -242,12 +255,17 @@ export class Timer extends GObject.Object {
     return colorScheme === this.#colorSchemeSettings.get_string("night") ? Time.NIGHT : Time.DAY;
   }
 
-  #onLocationStateChanged() {
+  #onSystemLocationStateChanged() {
     this.disable();
     this.enable();
   }
 
-  #onLocationSettingsChanged() {
+  #onManualLocationStateChanged() {
+    this.disable();
+    this.enable();
+  }
+
+  #onLocationChanged() {
     this.#updateSuntimes();
   }
 
@@ -268,56 +286,52 @@ export class Timer extends GObject.Object {
   #onGeoclueReady(_geoclue, result) {
     try {
       this.#geoclue = Geoclue.Simple.new_finish(result);
-      this.#geoclueLocationConnectionId = this.#geoclue.connect("notify::location", this.#onLocationChanged.bind(this));
+      this.#geoclueLocationConnectionId = this.#geoclue.connect(
+        "notify::location",
+        this.#onGeoclueLocationChanged.bind(this),
+      );
       debug.message("Connected to GeoClue.");
-      this.#onLocationChanged();
+      this.#onGeoclueLocationChanged();
     } catch (e) {
-      const [latitude, longitude] = this.#settings.get_value("location").deepUnpack();
-      if (latitude >= -90 && latitude <= 90 && longitude >= -180 && longitude <= 180) {
-        console.error(
-          `[${NTS.metadata.name}] Unable to retrieve the location, using the last known location instead.\n${e}`,
-        );
-        this.#updateSuntimes();
-      } else {
-        console.error(
-          `[${NTS.metadata.name}] Unable to retrieve the location, using the manual schedule times instead.\n${e}`,
-        );
+      console.error(
+        `[${NTS.metadata.name}] Unable to retrieve the location, using the manual schedule times instead.\n${e}`,
+      );
 
-        const source = new MessageTray.Source({
-          title: NTS.metadata.name,
-          icon: Gio.icon_new_for_string(
-            GLib.build_filenamev([NTS.metadata.path, "icons", "nightthemeswitcher-symbolic.svg"]),
-          ),
-        });
-        messageTray.add(source);
+      const source = new MessageTray.Source({
+        title: NTS.metadata.name,
+        icon: Gio.icon_new_for_string(
+          GLib.build_filenamev([NTS.metadata.path, "icons", "nightthemeswitcher-symbolic.svg"]),
+        ),
+      });
+      messageTray.add(source);
 
-        const notification = new MessageTray.Notification({
-          source,
-          title: _("Unknown Location"),
-          body: _("A manual schedule will be used to switch the dark mode."),
-          "icon-name": "location-services-disabled-symbolic",
-        });
-        notification.addAction(_("Edit Manual Schedule"), () => NTS.openPreferences());
+      const notification = new MessageTray.Notification({
+        source,
+        title: _("Error while getting your location"),
+        body: _("A manual schedule will be used. You can edit it or manually set your location in the preferences."),
+        "icon-name": "location-services-disabled-symbolic",
+      });
+      notification.addAction(_("Open Preferences"), () => NTS.openPreferences());
 
-        notification.connect("activated", () => NTS.openPreferences());
+      notification.connect("activated", () => NTS.openPreferences());
 
-        source.addNotification(notification);
+      source.addNotification(notification);
 
-        this.#settings.set_boolean("manual-schedule", true);
-      }
+      this.#timeSettings.set_boolean("manual-schedule", true);
     }
   }
 
-  #onLocationChanged(_geoclue, _location) {
+  #onGeoclueLocationChanged(_geoclue, _location) {
     debug.message("Location has changed.");
     const { latitude, longitude } = this.#geoclue.get_location();
     debug.message(`Current location: (${latitude};${longitude})`);
-    this.#settings.set_value("location", new GLib.Variant("(dd)", [latitude, longitude]));
+    this.#locationSettings.set_double("latitude", latitude);
+    this.#locationSettings.set_double("longitude", longitude);
   }
 
   #computeTime() {
-    const sunrise = this.#settings.get_double("sunrise");
-    const sunset = this.#settings.get_double("sunset");
+    const sunrise = this.#timeSettings.get_double("sunrise");
+    const sunset = this.#timeSettings.get_double("sunset");
     const datetime = GLib.DateTime.new_now_local();
     const hour = datetime.get_hour() + datetime.get_minute() / 60 + datetime.get_second() / 3600;
 
@@ -326,11 +340,12 @@ export class Timer extends GObject.Object {
     // Sunset happens on the day after
     else if (sunrise > sunset) return hour >= sunrise || hour < sunset ? Time.DAY : Time.NIGHT;
     // Sunset and Sunrise times are identical; preserve current theme
-    else return this.#time || this.#colorSchemeToTime(this.#interfaceSettings.get_string("color-scheme"));
+    else return this.#time || this.#colorSchemeToTime(this.#systemInterfaceSettings.get_string("color-scheme"));
   }
 
   #updateSuntimes() {
-    const [latitude, longitude] = this.#settings.get_value("location").deepUnpack();
+    const latitude = this.#locationSettings.get_double("latitude");
+    const longitude = this.#locationSettings.get_double("longitude");
 
     if (latitude < -90 && latitude > 90 && longitude < -180 && longitude > 180) return;
 
@@ -386,12 +401,12 @@ export class Timer extends GObject.Object {
 
     const modulo = (n, m) => ((n % m) + m) % m;
 
-    const offset = this.#settings.get_double("offset");
+    const offset = this.#timeSettings.get_double("offset");
     const sunrise = modulo(timeSunrise * 24 + offset, 24);
     const sunset = modulo(timeSunset * 24 - offset, 24);
 
-    this.#settings.set_double("sunrise", sunrise);
-    this.#settings.set_double("sunset", sunset);
+    this.#timeSettings.set_double("sunrise", sunrise);
+    this.#timeSettings.set_double("sunset", sunset);
 
     debug.message(`New sun times: (sunrise: ${sunrise}; sunset: ${sunset})`);
   }

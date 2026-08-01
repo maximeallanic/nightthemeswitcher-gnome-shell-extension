@@ -70,7 +70,10 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
         colorSchemeSettings: this.getSettings(`${this.metadata["settings-schema"]}.color-scheme`),
       }),
       new CommandsPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.commands`) }),
-      new TweaksPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.time`) }),
+      new TweaksPage({
+        locationSettings: this.getSettings(`${this.metadata["settings-schema"]}.location`),
+        timeSettings: this.getSettings(`${this.metadata["settings-schema"]}.time`),
+      }),
       new ContributePage(),
     ].forEach((page) => window.add(page));
   }
