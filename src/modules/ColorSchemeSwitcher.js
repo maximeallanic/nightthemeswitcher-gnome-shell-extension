@@ -14,7 +14,6 @@ import { Switcher } from "./Switcher.js";
  * The Color Scheme Switcher changes the system color scheme according to the time.
  */
 export class ColorSchemeSwitcher extends Switcher {
-  #settings;
   #interfaceSettings;
   #timer;
 
@@ -25,15 +24,12 @@ export class ColorSchemeSwitcher extends Switcher {
    * @param {import("./Timer.js").Timer} params.timer Timer to listen to.
    */
   constructor({ timer }) {
-    const settings = NTS.getSettings(`${NTS.metadata["settings-schema"]}.color-scheme`);
     super({
       name: "Color Scheme",
       timer,
-      settings,
       callback: (time) => this.#onTimeChanged(time),
     });
     this.#timer = timer;
-    this.#settings = settings;
     this.#interfaceSettings = new Gio.Settings({ schema: "org.gnome.desktop.interface" });
   }
 
@@ -50,14 +46,6 @@ export class ColorSchemeSwitcher extends Switcher {
   #connectSettings() {
     debug.message("Connecting Color Scheme Switcher to settings...");
     this.#settingsConnections.push({
-      settings: this.#settings,
-      id: this.#settings.connect("changed::day", this.#onColorSchemeChanged.bind(this)),
-    });
-    this.#settingsConnections.push({
-      settings: this.#settings,
-      id: this.#settings.connect("changed::night", this.#onColorSchemeChanged.bind(this)),
-    });
-    this.#settingsConnections.push({
       settings: this.#interfaceSettings,
       id: this.#interfaceSettings.connect("changed::color-scheme", this.#onSystemColorSchemeChanged.bind(this)),
     });
@@ -70,14 +58,8 @@ export class ColorSchemeSwitcher extends Switcher {
   }
 
   #onTimeChanged(time) {
-    const colorScheme = time === Time.NIGHT ? this.#settings.get_string("night") : this.#settings.get_string("day");
+    const colorScheme = time === Time.NIGHT ? ColorScheme.PREFER_DARK : ColorScheme.DEFAULT;
     this.#interfaceSettings.set_string("color-scheme", colorScheme);
-  }
-
-  #onColorSchemeChanged(_settings, time) {
-    const colorScheme = this.#settings.get_string(time);
-    debug.message(`${time} color scheme changed to ${colorScheme}.`);
-    if (time === this.#timer.time) this.#interfaceSettings.set_string("color-scheme", colorScheme);
   }
 
   #onSystemColorSchemeChanged() {

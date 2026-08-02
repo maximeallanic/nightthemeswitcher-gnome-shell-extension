@@ -27,11 +27,11 @@ export class Switcher {
    * @param {object} params Params object.
    * @param {string} params.name Name of the switcher.
    * @param {import("./Timer.js").Timer} params.timer Timer to listen to.
-   * @param {import("gi://Gio").default.Settings} params.settings Settings.
+   * @param {?import("gi://Gio").default.Settings} params.settings Settings.
    * @param {TimeChangedCallback} params.callback Callback function.
    * @param {boolean} params.disableable If the switcher can be disabled using an `enabled` key in the settings.
    */
-  constructor({ name, timer, settings, callback, disableable = false }) {
+  constructor({ name, timer, settings = null, callback, disableable = false }) {
     this.#name = name;
     this.#timer = timer;
     this.#settings = settings;
@@ -41,6 +41,8 @@ export class Switcher {
 
   enable() {
     debug.message(`Enabling ${this.#name} switcher...`);
+    if (this.#disableable && !this.#settings)
+      throw new Error(`${this.#name} Switcher can't be disabled without settings.`);
     if (this.#disableable) this.#watchStatus();
     if (!this.#disableable || this.#settings.get_boolean("enabled")) {
       this.#connectTimer();

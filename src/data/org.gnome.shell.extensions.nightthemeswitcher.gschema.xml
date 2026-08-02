@@ -16,11 +16,6 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <value nick="teal" value="8"/>
     <value nick="yellow" value="9"/>
   </enum>
-  <enum id="org.gnome.shell.extensions.nightthemeswitcher.color-scheme-enum">
-    <value nick="default" value="0"/>
-    <value nick="prefer-dark" value="1"/>
-    <value nick="prefer-light" value="2"/>
-  </enum>
   <schema id="org.gnome.shell.extensions.nightthemeswitcher" path="/org/gnome/shell/extensions/nightthemeswitcher/">
     <key name="settings-version" type="i">
       <default>0</default>
@@ -74,14 +69,6 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <key name="longitude" type="d">
       <range min="-180" max="180"/>
       <default>0</default>
-    </key>
-  </schema>
-  <schema id="org.gnome.shell.extensions.nightthemeswitcher.color-scheme" path="/org/gnome/shell/extensions/nightthemeswitcher/color-scheme/">
-    <key name="day" enum="org.gnome.shell.extensions.nightthemeswitcher.color-scheme-enum">
-      <default>"default"</default>
-    </key>
-    <key name="night" enum="org.gnome.shell.extensions.nightthemeswitcher.color-scheme-enum">
-      <default>"prefer-dark"</default>
     </key>
   </schema>
   <schema id="org.gnome.shell.extensions.nightthemeswitcher.accent-color" path="/org/gnome/shell/extensions/nightthemeswitcher/accent-color/">

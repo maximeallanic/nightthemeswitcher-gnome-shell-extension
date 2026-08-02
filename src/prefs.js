@@ -67,7 +67,6 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     [
       new AppearancePage({
         accentColorSettings: this.getSettings(`${this.metadata["settings-schema"]}.accent-color`),
-        colorSchemeSettings: this.getSettings(`${this.metadata["settings-schema"]}.color-scheme`),
       }),
       new CommandsPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.commands`) }),
       new TweaksPage({

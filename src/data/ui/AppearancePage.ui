@@ -27,7 +27,9 @@ SPDX-License-Identifier: GPL-3.0-or-later
                     <property name="name">day</property>
                     <property name="title" translatable="yes">Day</property>
                     <property name="child">
-                      <object class="AppearanceChooser" id="day_appearance_chooser"/>
+                      <object class="AppearanceChooser" id="day_appearance_chooser">
+                        <property name="color-scheme">default</property>
+                      </object>
                     </property>
                   </object>
                 </child>
@@ -36,7 +38,9 @@ SPDX-License-Identifier: GPL-3.0-or-later
                     <property name="name">night</property>
                     <property name="title" translatable="yes">Night</property>
                     <property name="child">
-                      <object class="AppearanceChooser" id="night_appearance_chooser"/>
+                      <object class="AppearanceChooser" id="night_appearance_chooser">
+                        <property name="color-scheme">prefer-dark</property>
+                      </object>
                     </property>
                   </object>
                 </child>

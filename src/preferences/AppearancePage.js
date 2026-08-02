@@ -17,7 +17,7 @@ export class AppearancePage extends Adw.PreferencesPage {
     );
   }
 
-  constructor({ accentColorSettings, colorSchemeSettings, ...params } = {}) {
+  constructor({ accentColorSettings, ...params } = {}) {
     super(params);
     const backgroundSettings = new Gio.Settings({ schema: "org.gnome.desktop.background" });
     const interfaceSettings = new Gio.Settings({ schema: "org.gnome.desktop.interface" });
@@ -29,9 +29,6 @@ export class AppearancePage extends Adw.PreferencesPage {
 
     accentColorSettings.bind("day", this._day_appearance_chooser, "accent-color", Gio.SettingsBindFlags.DEFAULT);
     accentColorSettings.bind("night", this._night_appearance_chooser, "accent-color", Gio.SettingsBindFlags.DEFAULT);
-
-    colorSchemeSettings.bind("day", this._day_appearance_chooser, "color-scheme", Gio.SettingsBindFlags.DEFAULT);
-    colorSchemeSettings.bind("night", this._night_appearance_chooser, "color-scheme", Gio.SettingsBindFlags.DEFAULT);
 
     backgroundSettings.bind(
       "picture-uri",

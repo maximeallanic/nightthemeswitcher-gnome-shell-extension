@@ -28,39 +28,6 @@ SPDX-License-Identifier: GPL-3.0-or-later
       <object class="AdwPreferencesGroup">
         <child>
           <object class="AdwActionRow">
-            <property name="title" translatable="yes">Style</property>
-            <child>
-              <object class="AdwToggleGroup">
-                <style>
-                  <class name="flat"/>
-                  <class name="round"/>
-                </style>
-                <property name="valign">center</property>
-                <property name="active-name" bind-source="AppearanceChooser" bind-property="color-scheme" bind-flags="bidirectional"/>
-                <child>
-                  <object class="AdwToggle">
-                    <property name="name">prefer-light</property>
-                    <property name="label" translatable="yes">Light</property>
-                  </object>
-                </child>
-                <child>
-                  <object class="AdwToggle">
-                    <property name="name">default</property>
-                    <property name="label" translatable="yes">Default</property>
-                  </object>
-                </child>
-                <child>
-                  <object class="AdwToggle">
-                    <property name="name">prefer-dark</property>
-                    <property name="label" translatable="yes">Dark</property>
-                  </object>
-                </child>
-              </object>
-            </child>
-          </object>
-        </child>
-        <child>
-          <object class="AdwActionRow">
             <property name="title" translatable="yes">Accent color</property>
             <child>
               <object class="ColorChooser">
