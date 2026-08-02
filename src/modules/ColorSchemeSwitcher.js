@@ -5,6 +5,7 @@ import Gio from "gi://Gio";
 
 import * as debug from "../debug.js";
 
+import { ColorScheme } from "../enums/ColorScheme.js";
 import { Time } from "../enums/Time.js";
 
 import { Switcher } from "./Switcher.js";
@@ -80,8 +81,9 @@ export class ColorSchemeSwitcher extends Switcher {
   }
 
   #onSystemColorSchemeChanged() {
-    const colorScheme = this.#interfaceSettings.get_string("color-scheme");
-    debug.message(`System color scheme changed to ${colorScheme}.`);
-    this.#timer.syncTimeToColorScheme(colorScheme);
+    const systemColorScheme = this.#interfaceSettings.get_string("color-scheme");
+    const time = systemColorScheme === ColorScheme.PREFER_DARK ? Time.NIGHT : Time.DAY;
+    debug.message(`System color scheme changed to ${systemColorScheme}, manually setting time to ${time}.`);
+    this.#timer.manuallyOverrideTime(time);
   }
 }
