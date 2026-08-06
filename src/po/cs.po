@@ -8,11 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-17 17:43+0200\n"
+"POT-Creation-Date: 2026-08-02 11:09+0200\n"
 "PO-Revision-Date: 2025-09-22 06:01+0000\n"
 "Last-Translator: Tomáš Mark <tomas@digitalspace.name>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/"
-"night-theme-switcher/extension/cs/>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/night-theme-"
+"switcher/extension/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,33 +20,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
 "X-Generator: Weblate 5.14-dev\n"
 
-#: src/data/ui/BackgroundButton.ui:8
+#: src/data/ui/AppearanceChooser.ui:31
+msgid "Accent color"
+msgstr ""
+
+#: src/data/ui/AppearanceChooser.ui:45
+#, fuzzy
+#| msgid "Backgrounds"
+msgid "Background"
+msgstr "Pozadí"
+
+#: src/data/ui/AppearancePage.ui:9
+msgid "Appearance"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:28
+msgid "Day"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:39
+#, fuzzy
+#| msgid "Night Light"
+msgid "Night"
+msgstr "Noční světlo"
+
+#: src/data/ui/AppearancePage.ui:54
+msgid "Settings are applied when the extension is enabled."
+msgstr ""
+
+#: src/data/ui/BackgroundButton.ui:12
 msgid "Change background"
 msgstr "Změnit pozadí"
 
-#: src/data/ui/BackgroundButton.ui:23
+#: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "Vybrat obrázek pozadí"
-
-#: src/data/ui/BackgroundsPage.ui:9
-msgid "Backgrounds"
-msgstr "Pozadí"
-
-#: src/data/ui/BackgroundsPage.ui:13
-msgid ""
-"Background switching is handled by the Shell, these settings allow you to "
-"change the images it uses."
-msgstr ""
-"O přepínání pozadí se stará Shell, tato nastavení umožňují změnit obrázky, "
-"které používá."
-
-#: src/data/ui/BackgroundsPage.ui:16
-msgid "Day background"
-msgstr "Denní pozadí"
-
-#: src/data/ui/BackgroundsPage.ui:29
-msgid "Night background"
-msgstr "Noční pozadí"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -56,11 +64,11 @@ msgstr "Příkazy"
 msgid "Run commands"
 msgstr "Spustit příkazy"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/SchedulePage.ui:21
+#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
 msgid "Sunrise"
 msgstr "Východ slunce"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/SchedulePage.ui:34
+#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
 msgid "Sunset"
 msgstr "Západ slunce"
 
@@ -75,40 +83,6 @@ msgstr "Zobrazit kód a nahlásit problémy"
 #: src/data/ui/ContributePage.ui:55
 msgid "Contribute to the translation"
 msgstr "Přispět k překladu"
-
-#: src/data/ui/SchedulePage.ui:9
-msgid "Schedule"
-msgstr "Plánování"
-
-#: src/data/ui/SchedulePage.ui:15
-msgid "Manual schedule"
-msgstr "Ruční plánování"
-
-#: src/data/ui/SchedulePage.ui:16
-msgid "Use a manual schedule instead of the one computed from your location."
-msgstr "Použijte ruční plánování místo plánování vypočteného z vaší polohy."
-
-#: src/data/ui/SchedulePage.ui:51
-msgid "Automatic schedule offset"
-msgstr "Automatický posun plánu"
-
-#: src/data/ui/SchedulePage.ui:52
-msgid ""
-"A positive value makes the night longer, a negative value makes the day "
-"longer."
-msgstr "Kladná hodnota prodlužuje noc, záporná hodnota prodlužuje den."
-
-#: src/data/ui/SchedulePage.ui:71
-msgid "hours"
-msgstr "hodin(y)"
-
-#: src/data/ui/SchedulePage.ui:84
-msgid "Run the transition when an app is fullscreen"
-msgstr "Spustit přechod když je aplikace v režimu celé obrazovky"
-
-#: src/data/ui/SchedulePage.ui:93
-msgid "Keyboard shortcut"
-msgstr "Klávesová zkratka"
 
 #: src/data/ui/ShortcutButton.ui:15
 msgid "Choose…"
@@ -139,25 +113,143 @@ msgstr "Dop."
 msgid "PM"
 msgstr "Odp."
 
-#: src/modules/Timer.js:285
-msgid "Unknown Location"
-msgstr "Neznámé umístění"
+#: src/data/ui/TweaksPage.ui:9
+msgid "Tweaks"
+msgstr ""
 
-#: src/modules/Timer.js:286
-msgid "A manual schedule will be used to switch the dark mode."
-msgstr "K přepnutí do tmavého režimu se použije ruční plán."
+#: src/data/ui/TweaksPage.ui:15
+#, fuzzy
+#| msgid "Manual time source"
+msgid "Manual location"
+msgstr "Ruční zdroj času"
 
-#: src/modules/Timer.js:290
-msgid "Edit Manual Schedule"
-msgstr "Upravit manuální rozvrh"
+#: src/data/ui/TweaksPage.ui:16
+#, fuzzy
+#| msgid ""
+#| "Use a manual schedule instead of the one computed from your location."
+msgid "Use a manual location instead of system the location service."
+msgstr "Použijte ruční plánování místo plánování vypočteného z vaší polohy."
 
-#: src/preferences/BackgroundButton.js:97
+#: src/data/ui/TweaksPage.ui:24
+msgid "Latitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:40
+msgid "Longitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:62
+msgid "Manual schedule"
+msgstr "Ruční plánování"
+
+#: src/data/ui/TweaksPage.ui:63
+msgid "Use a manual schedule instead of the one computed from your location."
+msgstr "Použijte ruční plánování místo plánování vypočteného z vaší polohy."
+
+#: src/data/ui/TweaksPage.ui:107
+msgid "Automatic schedule offset"
+msgstr "Automatický posun plánu"
+
+#: src/data/ui/TweaksPage.ui:108
+msgid ""
+"A positive value makes the night longer, a negative value makes the day "
+"longer."
+msgstr "Kladná hodnota prodlužuje noc, záporná hodnota prodlužuje den."
+
+#: src/data/ui/TweaksPage.ui:127
+msgid "hours"
+msgstr "hodin(y)"
+
+#: src/data/ui/TweaksPage.ui:140
+msgid "Run the transition when an app is fullscreen"
+msgstr "Spustit přechod když je aplikace v režimu celé obrazovky"
+
+#: src/data/ui/TweaksPage.ui:149
+msgid "Keyboard shortcut"
+msgstr "Klávesová zkratka"
+
+#: src/modules/Timer.js:297
+msgid "Error while getting your location"
+msgstr ""
+
+#: src/modules/Timer.js:298
+msgid ""
+"A manual schedule will be used. You can edit it or manually set your "
+"location in the preferences."
+msgstr ""
+
+#: src/modules/Timer.js:301
+msgid "Open Preferences"
+msgstr ""
+
+#: src/preferences/BackgroundButton.js:48
 msgid "This image format is not supported."
 msgstr "Tento formát obrázku není podporován."
 
-#: src/preferences/BackgroundButton.js:109
+#: src/preferences/BackgroundButton.js:61
 msgid "Image files"
 msgstr "Obrázky"
+
+#: src/preferences/ColorChooser.js:41
+msgid "Blue"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:42
+msgid "Teal"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:43
+msgid "Green"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:44
+msgid "Yellow"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:45
+msgid "Orange"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:46
+msgid "Red"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:47
+msgid "Pink"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:48
+msgid "Purple"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:49
+msgid "Slate"
+msgstr ""
+
+#~ msgid ""
+#~ "Background switching is handled by the Shell, these settings allow you to "
+#~ "change the images it uses."
+#~ msgstr ""
+#~ "O přepínání pozadí se stará Shell, tato nastavení umožňují změnit "
+#~ "obrázky, které používá."
+
+#~ msgid "Day background"
+#~ msgstr "Denní pozadí"
+
+#~ msgid "Night background"
+#~ msgstr "Noční pozadí"
+
+#~ msgid "Schedule"
+#~ msgstr "Plánování"
+
+#~ msgid "Unknown Location"
+#~ msgstr "Neznámé umístění"
+
+#~ msgid "A manual schedule will be used to switch the dark mode."
+#~ msgstr "K přepnutí do tmavého režimu se použije ruční plán."
+
+#~ msgid "Edit Manual Schedule"
+#~ msgstr "Upravit manuální rozvrh"
 
 #~ msgid "Open Location Settings"
 #~ msgstr "Otevřít nastavení polohy"
@@ -379,9 +471,6 @@ msgstr "Obrázky"
 #~ msgid "Use a transition when changing the color scheme"
 #~ msgstr "Při změně barevného schématu použijte přechod"
 
-#~ msgid "Manual time source"
-#~ msgstr "Ruční zdroj času"
-
 #~ msgid ""
 #~ "The extension will try to use Night Light or Location Services to "
 #~ "automatically set your current sunrise and sunset times if they are "
@@ -402,9 +491,6 @@ msgstr "Obrázky"
 
 #~ msgid "Smooth transition between day and night appearance."
 #~ msgstr "Plynulý přechod mezi denním a nočním vzhledem."
-
-#~ msgid "Night Light"
-#~ msgstr "Noční světlo"
 
 #~ msgid "These settings only apply when Night Light is the time source."
 #~ msgstr ""

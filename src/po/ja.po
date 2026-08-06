@@ -7,10 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-17 17:43+0200\n"
+"POT-Creation-Date: 2026-08-02 11:09+0200\n"
 "PO-Revision-Date: 2024-03-24 06:01+0000\n"
-"Last-Translator: citrus flavor <citrusflavor@users.noreply.hosted.weblate."
-"org>\n"
+"Last-Translator: citrus flavor "
+"<citrusflavor@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/night-theme-"
 "switcher/extension/ja/>\n"
 "Language: ja\n"
@@ -20,33 +20,41 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.5-dev\n"
 
-#: src/data/ui/BackgroundButton.ui:8
+#: src/data/ui/AppearanceChooser.ui:31
+msgid "Accent color"
+msgstr ""
+
+#: src/data/ui/AppearanceChooser.ui:45
+#, fuzzy
+#| msgid "Backgrounds"
+msgid "Background"
+msgstr "デスクトップ背景"
+
+#: src/data/ui/AppearancePage.ui:9
+msgid "Appearance"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:28
+msgid "Day"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:39
+#, fuzzy
+#| msgid "Night Light"
+msgid "Night"
+msgstr "夜間モード"
+
+#: src/data/ui/AppearancePage.ui:54
+msgid "Settings are applied when the extension is enabled."
+msgstr ""
+
+#: src/data/ui/BackgroundButton.ui:12
 msgid "Change background"
 msgstr "デスクトップ背景の変更"
 
-#: src/data/ui/BackgroundButton.ui:23
+#: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "背景画像を選択してください"
-
-#: src/data/ui/BackgroundsPage.ui:9
-msgid "Backgrounds"
-msgstr "デスクトップ背景"
-
-#: src/data/ui/BackgroundsPage.ui:13
-msgid ""
-"Background switching is handled by the Shell, these settings allow you to "
-"change the images it uses."
-msgstr ""
-"デスクトップ背景の切り替えはシェルによって処理され、これらの設定によりデスク"
-"トップ背景に使用する画像を変更することができます。"
-
-#: src/data/ui/BackgroundsPage.ui:16
-msgid "Day background"
-msgstr "日中のデスクトップ背景"
-
-#: src/data/ui/BackgroundsPage.ui:29
-msgid "Night background"
-msgstr "夜間のデスクトップ背景"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -56,11 +64,11 @@ msgstr "コマンド"
 msgid "Run commands"
 msgstr "コマンドの実行"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/SchedulePage.ui:21
+#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
 msgid "Sunrise"
 msgstr "日の出"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/SchedulePage.ui:34
+#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
 msgid "Sunset"
 msgstr "日の入り"
 
@@ -75,41 +83,6 @@ msgstr "コードの表示と問題の報告"
 #: src/data/ui/ContributePage.ui:55
 msgid "Contribute to the translation"
 msgstr "翻訳の協力"
-
-#: src/data/ui/SchedulePage.ui:9
-msgid "Schedule"
-msgstr "スケジュール"
-
-#: src/data/ui/SchedulePage.ui:15
-msgid "Manual schedule"
-msgstr "スケジュールの手動設定"
-
-#: src/data/ui/SchedulePage.ui:16
-msgid "Use a manual schedule instead of the one computed from your location."
-msgstr ""
-"位置情報を基に計算されたスケジュールの代替として手動設定を使用してください。"
-
-#: src/data/ui/SchedulePage.ui:51
-msgid "Automatic schedule offset"
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:52
-msgid ""
-"A positive value makes the night longer, a negative value makes the day "
-"longer."
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:71
-msgid "hours"
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:84
-msgid "Run the transition when an app is fullscreen"
-msgstr "アプリケーションが全画面表示になったときに画面遷移を実行する"
-
-#: src/data/ui/SchedulePage.ui:93
-msgid "Keyboard shortcut"
-msgstr "キーボードショートカット"
 
 #: src/data/ui/ShortcutButton.ui:15
 msgid "Choose…"
@@ -140,25 +113,145 @@ msgstr "午前"
 msgid "PM"
 msgstr "午後"
 
-#: src/modules/Timer.js:285
-msgid "Unknown Location"
-msgstr "現在位置が不明です"
+#: src/data/ui/TweaksPage.ui:9
+msgid "Tweaks"
+msgstr ""
 
-#: src/modules/Timer.js:286
-msgid "A manual schedule will be used to switch the dark mode."
-msgstr "手動設定されたスケジュールを使用してダークモードを切り替えます。"
+#: src/data/ui/TweaksPage.ui:15
+#, fuzzy
+#| msgid "Manual time source"
+msgid "Manual location"
+msgstr "時刻を取得するソースの手動設定"
 
-#: src/modules/Timer.js:290
-msgid "Edit Manual Schedule"
-msgstr "スケジュールの変更"
+#: src/data/ui/TweaksPage.ui:16
+#, fuzzy
+#| msgid ""
+#| "Use a manual schedule instead of the one computed from your location."
+msgid "Use a manual location instead of system the location service."
+msgstr ""
+"位置情報を基に計算されたスケジュールの代替として手動設定を使用してください。"
 
-#: src/preferences/BackgroundButton.js:97
+#: src/data/ui/TweaksPage.ui:24
+msgid "Latitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:40
+msgid "Longitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:62
+msgid "Manual schedule"
+msgstr "スケジュールの手動設定"
+
+#: src/data/ui/TweaksPage.ui:63
+msgid "Use a manual schedule instead of the one computed from your location."
+msgstr ""
+"位置情報を基に計算されたスケジュールの代替として手動設定を使用してください。"
+
+#: src/data/ui/TweaksPage.ui:107
+msgid "Automatic schedule offset"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:108
+msgid ""
+"A positive value makes the night longer, a negative value makes the day "
+"longer."
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:127
+msgid "hours"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:140
+msgid "Run the transition when an app is fullscreen"
+msgstr "アプリケーションが全画面表示になったときに画面遷移を実行する"
+
+#: src/data/ui/TweaksPage.ui:149
+msgid "Keyboard shortcut"
+msgstr "キーボードショートカット"
+
+#: src/modules/Timer.js:297
+msgid "Error while getting your location"
+msgstr ""
+
+#: src/modules/Timer.js:298
+msgid ""
+"A manual schedule will be used. You can edit it or manually set your "
+"location in the preferences."
+msgstr ""
+
+#: src/modules/Timer.js:301
+msgid "Open Preferences"
+msgstr ""
+
+#: src/preferences/BackgroundButton.js:48
 msgid "This image format is not supported."
 msgstr "この画像形式は利用できません。"
 
-#: src/preferences/BackgroundButton.js:109
+#: src/preferences/BackgroundButton.js:61
 msgid "Image files"
 msgstr ""
+
+#: src/preferences/ColorChooser.js:41
+msgid "Blue"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:42
+msgid "Teal"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:43
+msgid "Green"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:44
+msgid "Yellow"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:45
+msgid "Orange"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:46
+msgid "Red"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:47
+msgid "Pink"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:48
+msgid "Purple"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:49
+msgid "Slate"
+msgstr ""
+
+#~ msgid ""
+#~ "Background switching is handled by the Shell, these settings allow you to "
+#~ "change the images it uses."
+#~ msgstr ""
+#~ "デスクトップ背景の切り替えはシェルによって処理され、これらの設定によりデス"
+#~ "クトップ背景に使用する画像を変更することができます。"
+
+#~ msgid "Day background"
+#~ msgstr "日中のデスクトップ背景"
+
+#~ msgid "Night background"
+#~ msgstr "夜間のデスクトップ背景"
+
+#~ msgid "Schedule"
+#~ msgstr "スケジュール"
+
+#~ msgid "Unknown Location"
+#~ msgstr "現在位置が不明です"
+
+#~ msgid "A manual schedule will be used to switch the dark mode."
+#~ msgstr "手動設定されたスケジュールを使用してダークモードを切り替えます。"
+
+#~ msgid "Edit Manual Schedule"
+#~ msgstr "スケジュールの変更"
 
 #~ msgid "Open Location Settings"
 #~ msgstr "位置情報の設定を開く"
@@ -379,9 +472,6 @@ msgstr ""
 #~ msgid "Use a transition when changing the color scheme"
 #~ msgstr "配色を切り替える時に切り替え効果を使用する"
 
-#~ msgid "Manual time source"
-#~ msgstr "時刻を取得するソースの手動設定"
-
 #~ msgid ""
 #~ "The extension will try to use Night Light or Location Services to "
 #~ "automatically set your current sunrise and sunset times if they are "
@@ -403,9 +493,6 @@ msgstr ""
 
 #~ msgid "Smooth transition between day and night appearance."
 #~ msgstr "日中と夜間の外観の切り替えをスムーズにします。"
-
-#~ msgid "Night Light"
-#~ msgstr "夜間モード"
 
 #~ msgid "These settings only apply when Night Light is the time source."
 #~ msgstr ""

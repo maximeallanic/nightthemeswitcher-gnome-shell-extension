@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-17 17:43+0200\n"
+"POT-Creation-Date: 2026-08-02 11:09+0200\n"
 "PO-Revision-Date: 2022-07-31 08:31+0000\n"
 "Last-Translator: Sergio Varela <sergitroll9@gmail.com>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/night-theme-"
@@ -18,31 +18,41 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 4.14-dev\n"
 
-#: src/data/ui/BackgroundButton.ui:8
+#: src/data/ui/AppearanceChooser.ui:31
+msgid "Accent color"
+msgstr ""
+
+#: src/data/ui/AppearanceChooser.ui:45
+#, fuzzy
+#| msgid "Backgrounds"
+msgid "Background"
+msgstr "Fondoak"
+
+#: src/data/ui/AppearancePage.ui:9
+msgid "Appearance"
+msgstr "Itxura"
+
+#: src/data/ui/AppearancePage.ui:28
+msgid "Day"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:39
+#, fuzzy
+#| msgid "Night Light"
+msgid "Night"
+msgstr "Gaueko argia"
+
+#: src/data/ui/AppearancePage.ui:54
+msgid "Settings are applied when the extension is enabled."
+msgstr ""
+
+#: src/data/ui/BackgroundButton.ui:12
 msgid "Change background"
 msgstr "Aldatu fondoa"
 
-#: src/data/ui/BackgroundButton.ui:23
+#: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "Hautatu hondoko irudia"
-
-#: src/data/ui/BackgroundsPage.ui:9
-msgid "Backgrounds"
-msgstr "Fondoak"
-
-#: src/data/ui/BackgroundsPage.ui:13
-msgid ""
-"Background switching is handled by the Shell, these settings allow you to "
-"change the images it uses."
-msgstr ""
-
-#: src/data/ui/BackgroundsPage.ui:16
-msgid "Day background"
-msgstr "Eguneko fondoa"
-
-#: src/data/ui/BackgroundsPage.ui:29
-msgid "Night background"
-msgstr "Gaueko fondoa"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -52,11 +62,11 @@ msgstr "Komandoak"
 msgid "Run commands"
 msgstr "Komandoak exekutatu"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/SchedulePage.ui:21
+#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
 msgid "Sunrise"
 msgstr "Egunsentia"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/SchedulePage.ui:34
+#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
 msgid "Sunset"
 msgstr "Ilunabarra"
 
@@ -71,40 +81,6 @@ msgstr "Ikusi kodea eta erroreen berri eman"
 #: src/data/ui/ContributePage.ui:55
 msgid "Contribute to the translation"
 msgstr "Itzulpenetan lagundu"
-
-#: src/data/ui/SchedulePage.ui:9
-msgid "Schedule"
-msgstr "Ordutegia"
-
-#: src/data/ui/SchedulePage.ui:15
-msgid "Manual schedule"
-msgstr "Eskuzko ordutegia"
-
-#: src/data/ui/SchedulePage.ui:16
-msgid "Use a manual schedule instead of the one computed from your location."
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:51
-msgid "Automatic schedule offset"
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:52
-msgid ""
-"A positive value makes the night longer, a negative value makes the day "
-"longer."
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:71
-msgid "hours"
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:84
-msgid "Run the transition when an app is fullscreen"
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:93
-msgid "Keyboard shortcut"
-msgstr "Teklatuaren lasterbidea"
 
 #: src/data/ui/ShortcutButton.ui:15
 msgid "Choose…"
@@ -135,29 +111,134 @@ msgstr ""
 msgid "PM"
 msgstr ""
 
-#: src/modules/Timer.js:285
-#, fuzzy
-#| msgid "Button location"
-msgid "Unknown Location"
-msgstr "Botoiaren kokapena"
-
-#: src/modules/Timer.js:286
-msgid "A manual schedule will be used to switch the dark mode."
+#: src/data/ui/TweaksPage.ui:9
+msgid "Tweaks"
 msgstr ""
 
-#: src/modules/Timer.js:290
+#: src/data/ui/TweaksPage.ui:15
 #, fuzzy
-#| msgid "Manual schedule"
-msgid "Edit Manual Schedule"
+#| msgid "Manual variants"
+msgid "Manual location"
+msgstr "Eskuzko aldaerak"
+
+#: src/data/ui/TweaksPage.ui:16
+msgid "Use a manual location instead of system the location service."
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:24
+msgid "Latitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:40
+msgid "Longitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:62
+msgid "Manual schedule"
 msgstr "Eskuzko ordutegia"
 
-#: src/preferences/BackgroundButton.js:97
+#: src/data/ui/TweaksPage.ui:63
+msgid "Use a manual schedule instead of the one computed from your location."
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:107
+msgid "Automatic schedule offset"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:108
+msgid ""
+"A positive value makes the night longer, a negative value makes the day "
+"longer."
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:127
+msgid "hours"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:140
+msgid "Run the transition when an app is fullscreen"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:149
+msgid "Keyboard shortcut"
+msgstr "Teklatuaren lasterbidea"
+
+#: src/modules/Timer.js:297
+msgid "Error while getting your location"
+msgstr ""
+
+#: src/modules/Timer.js:298
+msgid ""
+"A manual schedule will be used. You can edit it or manually set your "
+"location in the preferences."
+msgstr ""
+
+#: src/modules/Timer.js:301
+msgid "Open Preferences"
+msgstr ""
+
+#: src/preferences/BackgroundButton.js:48
 msgid "This image format is not supported."
 msgstr ""
 
-#: src/preferences/BackgroundButton.js:109
+#: src/preferences/BackgroundButton.js:61
 msgid "Image files"
 msgstr ""
+
+#: src/preferences/ColorChooser.js:41
+msgid "Blue"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:42
+msgid "Teal"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:43
+msgid "Green"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:44
+msgid "Yellow"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:45
+msgid "Orange"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:46
+msgid "Red"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:47
+msgid "Pink"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:48
+msgid "Purple"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:49
+msgid "Slate"
+msgstr ""
+
+#~ msgid "Day background"
+#~ msgstr "Eguneko fondoa"
+
+#~ msgid "Night background"
+#~ msgstr "Gaueko fondoa"
+
+#~ msgid "Schedule"
+#~ msgstr "Ordutegia"
+
+#, fuzzy
+#~| msgid "Button location"
+#~ msgid "Unknown Location"
+#~ msgstr "Botoiaren kokapena"
+
+#, fuzzy
+#~| msgid "Manual schedule"
+#~ msgid "Edit Manual Schedule"
+#~ msgstr "Eskuzko ordutegia"
 
 #, fuzzy
 #~| msgid "Extension Settings"
@@ -398,9 +479,6 @@ msgstr ""
 #~ msgid "Smooth transition between day and night appearance."
 #~ msgstr "Egunaren eta gauaren arteko trantsizio leuna."
 
-#~ msgid "Night Light"
-#~ msgstr "Gaueko argia"
-
 #~ msgid "These settings only apply when Night Light is the time source."
 #~ msgstr ""
 #~ "Gaueko argia denbora-iturria denean bakarrik aplikatzen dira hobekuntza "
@@ -543,9 +621,6 @@ msgstr ""
 #~ msgid "Switch cursor theme variants"
 #~ msgstr "Kurtsorearen gaiaren aldaerak aldatu"
 
-#~ msgid "Manual variants"
-#~ msgstr "Eskuzko aldaerak"
-
 #~ msgid ""
 #~ "You can manually set variants if the extension cannot automatically "
 #~ "detect the day and night variants of your GTK theme. Please <a "
@@ -569,9 +644,6 @@ msgstr ""
 
 #~ msgid "Donate on Liberapay"
 #~ msgstr "Dohaintza egin Liberapayen"
-
-#~ msgid "Appearance"
-#~ msgstr "Itxura"
 
 #~ msgid ""
 #~ "You can manually set variants if the extension cannot automatically "

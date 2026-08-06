@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-17 17:43+0200\n"
+"POT-Creation-Date: 2026-08-02 11:09+0200\n"
 "PO-Revision-Date: 2024-06-03 15:09+0000\n"
 "Last-Translator: hugoalh <hugoalh@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional) <https://hosted.weblate.org/projects/"
@@ -20,31 +20,39 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.6-dev\n"
 
-#: src/data/ui/BackgroundButton.ui:8
+#: src/data/ui/AppearanceChooser.ui:31
+msgid "Accent color"
+msgstr ""
+
+#: src/data/ui/AppearanceChooser.ui:45
+#, fuzzy
+#| msgid "Backgrounds"
+msgid "Background"
+msgstr "背景"
+
+#: src/data/ui/AppearancePage.ui:9
+msgid "Appearance"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:28
+msgid "Day"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:39
+msgid "Night"
+msgstr ""
+
+#: src/data/ui/AppearancePage.ui:54
+msgid "Settings are applied when the extension is enabled."
+msgstr ""
+
+#: src/data/ui/BackgroundButton.ui:12
 msgid "Change background"
 msgstr "變更背景"
 
-#: src/data/ui/BackgroundButton.ui:23
+#: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "選擇您的背景圖片"
-
-#: src/data/ui/BackgroundsPage.ui:9
-msgid "Backgrounds"
-msgstr "背景"
-
-#: src/data/ui/BackgroundsPage.ui:13
-msgid ""
-"Background switching is handled by the Shell, these settings allow you to "
-"change the images it uses."
-msgstr "背景切換是由 Shell 負責處理的，這些設定允許您變更其所使用的圖片。"
-
-#: src/data/ui/BackgroundsPage.ui:16
-msgid "Day background"
-msgstr "日間背景"
-
-#: src/data/ui/BackgroundsPage.ui:29
-msgid "Night background"
-msgstr "夜間背景"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -54,11 +62,11 @@ msgstr "指令"
 msgid "Run commands"
 msgstr "執行指令"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/SchedulePage.ui:21
+#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
 msgid "Sunrise"
 msgstr "日出"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/SchedulePage.ui:34
+#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
 msgid "Sunset"
 msgstr "日落"
 
@@ -73,40 +81,6 @@ msgstr "檢視程式碼和報告問題"
 #: src/data/ui/ContributePage.ui:55
 msgid "Contribute to the translation"
 msgstr "為翻譯做出貢獻"
-
-#: src/data/ui/SchedulePage.ui:9
-msgid "Schedule"
-msgstr "排程"
-
-#: src/data/ui/SchedulePage.ui:15
-msgid "Manual schedule"
-msgstr "手動排程"
-
-#: src/data/ui/SchedulePage.ui:16
-msgid "Use a manual schedule instead of the one computed from your location."
-msgstr "使用手動排程而不是根據你所在位置計算的時間。"
-
-#: src/data/ui/SchedulePage.ui:51
-msgid "Automatic schedule offset"
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:52
-msgid ""
-"A positive value makes the night longer, a negative value makes the day "
-"longer."
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:71
-msgid "hours"
-msgstr ""
-
-#: src/data/ui/SchedulePage.ui:84
-msgid "Run the transition when an app is fullscreen"
-msgstr "當某個應用程式全螢幕時也進行轉換"
-
-#: src/data/ui/SchedulePage.ui:93
-msgid "Keyboard shortcut"
-msgstr "鍵盤快捷鍵"
 
 #: src/data/ui/ShortcutButton.ui:15
 msgid "Choose…"
@@ -137,25 +111,139 @@ msgstr "上午"
 msgid "PM"
 msgstr "下午"
 
-#: src/modules/Timer.js:285
-msgid "Unknown Location"
-msgstr "未知位置"
+#: src/data/ui/TweaksPage.ui:9
+msgid "Tweaks"
+msgstr ""
 
-#: src/modules/Timer.js:286
-msgid "A manual schedule will be used to switch the dark mode."
-msgstr "手動排程將被用於切換深色模式。"
+#: src/data/ui/TweaksPage.ui:15
+msgid "Manual location"
+msgstr ""
 
-#: src/modules/Timer.js:290
-msgid "Edit Manual Schedule"
-msgstr "編輯手動排程"
+#: src/data/ui/TweaksPage.ui:16
+#, fuzzy
+#| msgid ""
+#| "Use a manual schedule instead of the one computed from your location."
+msgid "Use a manual location instead of system the location service."
+msgstr "使用手動排程而不是根據你所在位置計算的時間。"
 
-#: src/preferences/BackgroundButton.js:97
+#: src/data/ui/TweaksPage.ui:24
+msgid "Latitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:40
+msgid "Longitude"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:62
+msgid "Manual schedule"
+msgstr "手動排程"
+
+#: src/data/ui/TweaksPage.ui:63
+msgid "Use a manual schedule instead of the one computed from your location."
+msgstr "使用手動排程而不是根據你所在位置計算的時間。"
+
+#: src/data/ui/TweaksPage.ui:107
+msgid "Automatic schedule offset"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:108
+msgid ""
+"A positive value makes the night longer, a negative value makes the day "
+"longer."
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:127
+msgid "hours"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:140
+msgid "Run the transition when an app is fullscreen"
+msgstr "當某個應用程式全螢幕時也進行轉換"
+
+#: src/data/ui/TweaksPage.ui:149
+msgid "Keyboard shortcut"
+msgstr "鍵盤快捷鍵"
+
+#: src/modules/Timer.js:297
+msgid "Error while getting your location"
+msgstr ""
+
+#: src/modules/Timer.js:298
+msgid ""
+"A manual schedule will be used. You can edit it or manually set your "
+"location in the preferences."
+msgstr ""
+
+#: src/modules/Timer.js:301
+msgid "Open Preferences"
+msgstr ""
+
+#: src/preferences/BackgroundButton.js:48
 msgid "This image format is not supported."
 msgstr "不支援此圖片格式。"
 
-#: src/preferences/BackgroundButton.js:109
+#: src/preferences/BackgroundButton.js:61
 msgid "Image files"
 msgstr ""
+
+#: src/preferences/ColorChooser.js:41
+msgid "Blue"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:42
+msgid "Teal"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:43
+msgid "Green"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:44
+msgid "Yellow"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:45
+msgid "Orange"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:46
+msgid "Red"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:47
+msgid "Pink"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:48
+msgid "Purple"
+msgstr ""
+
+#: src/preferences/ColorChooser.js:49
+msgid "Slate"
+msgstr ""
+
+#~ msgid ""
+#~ "Background switching is handled by the Shell, these settings allow you to "
+#~ "change the images it uses."
+#~ msgstr "背景切換是由 Shell 負責處理的，這些設定允許您變更其所使用的圖片。"
+
+#~ msgid "Day background"
+#~ msgstr "日間背景"
+
+#~ msgid "Night background"
+#~ msgstr "夜間背景"
+
+#~ msgid "Schedule"
+#~ msgstr "排程"
+
+#~ msgid "Unknown Location"
+#~ msgstr "未知位置"
+
+#~ msgid "A manual schedule will be used to switch the dark mode."
+#~ msgstr "手動排程將被用於切換深色模式。"
+
+#~ msgid "Edit Manual Schedule"
+#~ msgstr "編輯手動排程"
 
 #~ msgid "Open Location Settings"
 #~ msgstr "開啟位置設定"
