@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: Jakub Steiner
+SPDX-License-Identifier: CC0-1.0
+-->
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="https://www.gtk.org/grappa" xmlns:ns3="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" ns1:rendering="symbolic" ns1:version="1" ns1:state-names="outline empty" ns1:state="outline" viewBox="0 0 16 16" preserveAspectRatio="xMidYMid meet" gpa:state="outline" ns0:state="outline" xmlns="http://www.w3.org/2000/svg">
+  <title>sun</title>
+  <path id="path0" class="transparent-fill foreground-stroke foreground-stroke" fill="none" stroke="rgb(0,0,0)" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round" d="M 14 8 L 15 8 M 12.28 3.71 L 13 3.01 M 8 2 L 8 1 M 3.72 3.71 L 3 3 M 1 8 L 2 8 M 3 12.99 L 3.72 12.28 M 8 15 L 8 14 M 13 13 L 12.28 12.28" ns1:states="outline" data-stroke-mid="2.0" data-stroke-min="1.0" data-stroke-max="3.0"></path>
+  <path id="path1" class="transparent-fill foreground-stroke foreground-stroke" fill="none" stroke="rgb(0,0,0)" stroke-width="1.317" stroke-linecap="round" stroke-linejoin="round" d="M 6 6 C 4.89543 7.10457, 4.89543 8.89543, 6 10 C 7.10457 11.1046, 8.89543 11.1046, 10 10 C 11.1046 8.89543, 11.1046 7.10457, 10 6 C 8.89543 4.89543, 7.10457 4.89543, 6 6 Z" ns1:states="outline" data-stroke-mid="1.88168" data-stroke-min="0.94084" data-stroke-max="2.82252"></path>
+  <metadata>
+    <rdf:rdf>
+      <work>
+        <license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+        <dc:creator>
+          <agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:bag>
+            <rdf:li>display-brightness lightness light sun weather-clear</rdf:li>
+          </rdf:bag>
+        </dc:subject>
+      </work>
+    </rdf:rdf>
+  </metadata>
+</svg>
