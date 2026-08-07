@@ -11,12 +11,17 @@ import Gtk from "gi://Gtk";
 
 import { ExtensionPreferences } from "resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js";
 
+import { migrate } from "./migrations.js";
+
 export default class NightThemeSwitcherPreferences extends ExtensionPreferences {
   /**
    * Fill the PreferencesWindow.
    * @param {import("gi://Adw").default.PreferencesWindow} window The PreferencesWindow to fill.
    */
   async fillPreferencesWindow(window) {
+    // Migrate from a previous version
+    migrate(this);
+
     // Load resources
     const resource = Gio.Resource.load(GLib.build_filenamev([this.path, "resources", "preferences.gresource"]));
     Gio.resources_register(resource);

@@ -34,7 +34,6 @@ export class AccentColorSwitcher extends Switcher {
     this.#timer = timer;
     this.#settings = settings;
     this.#interfaceSettings = new Gio.Settings({ schema: "org.gnome.desktop.interface" });
-    this.#initSettings();
   }
 
   enable() {
@@ -45,13 +44,6 @@ export class AccentColorSwitcher extends Switcher {
   disable() {
     super.disable();
     this.#disconnectSettings();
-  }
-
-  #initSettings() {
-    if (this.#settings.get_string(Time.DAY) === "unset")
-      this.#settings.set_string(Time.DAY, this.#interfaceSettings.get_string("accent-color"));
-    if (this.#settings.get_string(Time.NIGHT) === "unset")
-      this.#settings.set_string(Time.NIGHT, this.#interfaceSettings.get_string("accent-color"));
   }
 
   #connectSettings() {

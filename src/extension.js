@@ -5,6 +5,7 @@
 
 import { Extension } from "resource:///org/gnome/shell/extensions/extension.js";
 
+import { migrate } from "./migrations.js";
 import * as debug from "./debug.js";
 
 import { AccentColorSwitcher } from "./modules/AccentColorSwitcher.js";
@@ -17,6 +18,8 @@ export default class NightThemeSwitcher extends Extension {
 
   enable() {
     globalThis.NTS = this;
+
+    migrate(this);
 
     debug.message("Enabling extension...");
 

@@ -16,6 +16,7 @@ configure_file(
 main = [
   'debug.js',
   'extension.js',
+  'migrations.js',
   'prefs.js',
 ]
 enums = [

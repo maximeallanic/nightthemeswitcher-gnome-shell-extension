@@ -20,12 +20,6 @@ export class AppearancePage extends Adw.PreferencesPage {
   constructor({ accentColorSettings, ...params } = {}) {
     super(params);
     const backgroundSettings = new Gio.Settings({ schema: "org.gnome.desktop.background" });
-    const interfaceSettings = new Gio.Settings({ schema: "org.gnome.desktop.interface" });
-
-    if (accentColorSettings.get_string("day") === "unset")
-      accentColorSettings.set_string("day", interfaceSettings.get_string("accent-color"));
-    if (accentColorSettings.get_string("night") === "unset")
-      accentColorSettings.set_string("night", interfaceSettings.get_string("accent-color"));
 
     accentColorSettings.bind("day", this._day_appearance_chooser, "accent-color", Gio.SettingsBindFlags.DEFAULT);
     accentColorSettings.bind("night", this._night_appearance_chooser, "accent-color", Gio.SettingsBindFlags.DEFAULT);
