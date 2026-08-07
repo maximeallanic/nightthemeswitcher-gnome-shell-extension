@@ -35,7 +35,6 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     iconTheme.add_resource_path("/org/gnome/Shell/Extensions/nightthemeswitcher/preferences/icons");
 
     // Set window properties
-    window.set_size_request(420, 320);
     window.set_default_size(500, 630);
 
     // Dynamically import all classes

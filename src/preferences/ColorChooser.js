@@ -35,7 +35,7 @@ export class ColorChooser extends Gtk.Widget {
   }
 
   constructor({ ...params } = {}) {
-    super({ layoutManager: new Gtk.BoxLayout({ spacing: 6 }), ...params });
+    super({ layoutManager: new Gtk.BinLayout(), ...params });
 
     const colors = [
       { accentColor: AccentColor.BLUE, name: _("Blue") },
@@ -49,8 +49,16 @@ export class ColorChooser extends Gtk.Widget {
       { accentColor: AccentColor.SLATE, name: _("Slate") },
     ];
 
+    const flowBox = new Gtk.FlowBox({
+      maxChildrenPerLine: colors.length,
+      halign: Gtk.Align.END,
+      selectionMode: Gtk.SelectionMode.NONE,
+    });
+    flowBox.set_parent(this);
+
     let toggleGroup;
     for (const color of colors) {
+      const flowBoxChild = new Gtk.FlowBoxChild({ focusable: false });
       const button = new Gtk.ToggleButton({
         tooltipText: color.name,
         cssClasses: ["circular", color.accentColor],
@@ -67,7 +75,8 @@ export class ColorChooser extends Gtk.Widget {
 
       this.#buttons.push(button);
 
-      button.set_parent(this);
+      flowBoxChild.set_child(button);
+      flowBox.append(flowBoxChild);
     }
   }
 
