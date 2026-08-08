@@ -54,6 +54,8 @@ SPDX-License-Identifier: GPL-3.0-or-later
                 <style>
                   <class name="dimmed"/>
                 </style>
+                <property name="justify">center</property>
+                <property name="wrap">True</property>
                 <property name="label" translatable="yes">Settings are applied when the extension is enabled.</property>
               </object>
             </child>
