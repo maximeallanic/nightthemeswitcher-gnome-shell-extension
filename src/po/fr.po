@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Night Theme Switcher 7\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-08 21:59+0200\n"
-"PO-Revision-Date: 2026-08-07 14:51+0000\n"
+"PO-Revision-Date: 2026-08-08 20:37+0000\n"
 "Last-Translator: Romain Vigier <romain@romainvigier.fr>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/night-theme-"
 "switcher/extension/fr/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.8.1.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 
 #: src/data/ui/AppearanceChooser.ui:31
 msgid "Accent color"
@@ -60,16 +60,12 @@ msgid "Run commands"
 msgstr "Lancer des commandes"
 
 #: src/data/ui/CommandsPage.ui:22
-#, fuzzy
-#| msgid "Sunrise command"
 msgid "Sunrise commands"
-msgstr "Commande du lever de soleil"
+msgstr "Commandes au lever du soleil"
 
 #: src/data/ui/CommandsPage.ui:27
-#, fuzzy
-#| msgid "Sunset command"
 msgid "Sunset commands"
-msgstr "Commande du coucher de soleil"
+msgstr "Commandes au coucher du soleil"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
