@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2025-11-17 16:51+0000\n"
 "Last-Translator: A-Panic <andreapanico1997@gmail.com>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/night-theme-"
@@ -35,17 +35,17 @@ msgstr "Sfondi"
 msgid "Appearance"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 #, fuzzy
 #| msgid "Night Light"
 msgid "Night"
 msgstr "Modalità notturna"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -61,17 +61,21 @@ msgstr "Scegliere l'immagine di sfondo"
 msgid "Commands"
 msgstr "Comandi"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Eseguire dei comandi"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Alba"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "Comando all'alba"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Tramonto"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "Comando al tramonto"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -150,6 +154,14 @@ msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "Usa un programma manuale invece di quello determinato in base alla propria "
 "posizione."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Alba"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Tramonto"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -401,14 +413,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "I comandi verranno eseguiti al cambio di orario"
 
-#~ msgid "Sunrise command"
-#~ msgstr "Comando all'alba"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "Il comando da eseguire all'alba"
-
-#~ msgid "Sunset command"
-#~ msgstr "Comando al tramonto"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "Il comando da eseguire al tramonto"

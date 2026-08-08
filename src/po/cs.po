@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2025-09-22 06:01+0000\n"
 "Last-Translator: Tomáš Mark <tomas@digitalspace.name>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/night-theme-"
@@ -34,17 +34,17 @@ msgstr "Pozadí"
 msgid "Appearance"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 #, fuzzy
 #| msgid "Night Light"
 msgid "Night"
 msgstr "Noční světlo"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -60,17 +60,21 @@ msgstr "Vybrat obrázek pozadí"
 msgid "Commands"
 msgstr "Příkazy"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Spustit příkazy"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Východ slunce"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "Příkaz k východu slunce"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Západ slunce"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "Příkaz západu slunce"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -145,6 +149,14 @@ msgstr "Ruční plánování"
 #: src/data/ui/TweaksPage.ui:63
 msgid "Use a manual schedule instead of the one computed from your location."
 msgstr "Použijte ruční plánování místo plánování vypočteného z vaší polohy."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Východ slunce"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Západ slunce"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -393,14 +405,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "Příkazy se budou spouštět při změně času"
 
-#~ msgid "Sunrise command"
-#~ msgstr "Příkaz k východu slunce"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "Příkaz ke spuštění při východu slunce"
-
-#~ msgid "Sunset command"
-#~ msgstr "Příkaz západu slunce"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "Příkaz ke spuštění při západu slunce"

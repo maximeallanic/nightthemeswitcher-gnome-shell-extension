@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2025-01-21 06:01+0000\n"
 "Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/night-theme-"
@@ -32,15 +32,15 @@ msgstr "பின்னணிகள்"
 msgid "Appearance"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 msgid "Night"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -56,17 +56,21 @@ msgstr "உங்கள் பின்னணி படத்தைத் தே
 msgid "Commands"
 msgstr "கட்டளைகள்"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "கட்டளைகளை இயக்கவும்"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "சூரிய தோன்றுகை"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Run commands"
+msgid "Sunrise commands"
+msgstr "கட்டளைகளை இயக்கவும்"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "சூரிய மறைவு"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Run commands"
+msgid "Sunset commands"
+msgstr "கட்டளைகளை இயக்கவும்"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -141,6 +145,14 @@ msgstr "கையேடு அட்டவணை"
 msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "உங்கள் இருப்பிடத்திலிருந்து கணக்கிடப்பட்டதற்கு பதிலாக கையேடு அட்டவணையைப் பயன்படுத்தவும்."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "சூரிய தோன்றுகை"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "சூரிய மறைவு"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"

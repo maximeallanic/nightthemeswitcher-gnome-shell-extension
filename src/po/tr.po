@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher 43\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2025-10-11 14:07+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/night-theme-"
@@ -38,17 +38,17 @@ msgstr "Arka planlar"
 msgid "Appearance"
 msgstr "Görünüm"
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 #, fuzzy
 #| msgid "Night Light"
 msgid "Night"
 msgstr "Gece Işığı"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -64,17 +64,21 @@ msgstr "Arka plan görüntünüzü seçin"
 msgid "Commands"
 msgstr "Komutlar"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Komutları yürüt"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Gün doğumu"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "Gün doğumu komutu"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Gün batımı"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "Gün batımı komutu"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -151,6 +155,14 @@ msgstr "Elle zamanla"
 msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "Konumunuzdan hesaplanan zamanlama yerine elle yapılan bir zamanlama kullanın."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Gün doğumu"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Gün batımı"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -400,14 +412,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "Komutlar gün saati değişiminde yürütülecek"
 
-#~ msgid "Sunrise command"
-#~ msgstr "Gün doğumu komutu"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "Gündüz olunca yürütülecek komut"
-
-#~ msgid "Sunset command"
-#~ msgstr "Gün batımı komutu"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "Akşam olduğunda yürütülecek komut"

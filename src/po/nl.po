@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher 43\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2025-08-20 13:02+0000\n"
 "Last-Translator: Philip Goto <philip.goto@gmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/night-theme-"
@@ -36,17 +36,17 @@ msgstr "Achtergronden"
 msgid "Appearance"
 msgstr "Uiterlijk"
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 #, fuzzy
 #| msgid "Night Light"
 msgid "Night"
 msgstr "Nachtlicht"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -62,17 +62,21 @@ msgstr "Kies een achtergrondafbeelding"
 msgid "Commands"
 msgstr "Opdrachten"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Opdrachten uitvoeren"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Zonsopgang"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "Zonsopgangopdracht"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Zonsondergang"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "Zonsondergangopdracht"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -151,6 +155,14 @@ msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "Gebruik een handmatig schema in plaats van het schema dat op basis van uw "
 "locatie wordt berekend."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Zonsopgang"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Zonsondergang"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -401,14 +413,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "De opdrachten worden uitgevoerd na zonsopkomst/-ondergang"
 
-#~ msgid "Sunrise command"
-#~ msgstr "Zonsopgangopdracht"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "De opdracht die moet worden uitgevoerd bij zonsopkomst"
-
-#~ msgid "Sunset command"
-#~ msgstr "Zonsondergangopdracht"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "De opdracht die moet worden uitgevoerd bij zonsondergang"

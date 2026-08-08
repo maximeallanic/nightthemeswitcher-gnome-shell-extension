@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher 7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2026-08-07 14:51+0000\n"
 "Last-Translator: Romain Vigier <romain@romainvigier.fr>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/night-theme-"
@@ -31,15 +31,15 @@ msgstr "Arrière-plan"
 msgid "Appearance"
 msgstr "Apparence"
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr "Jour"
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 msgid "Night"
 msgstr "Nuit"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr "Les réglages sont appliqués quand l’extension est activée."
 
@@ -55,17 +55,21 @@ msgstr "Sélectionnez votre image d’arrière-plan"
 msgid "Commands"
 msgstr "Commandes"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Lancer des commandes"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Lever du soleil"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "Commande du lever de soleil"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Coucher du soleil"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "Commande du coucher de soleil"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -139,6 +143,14 @@ msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "Utilise un horaire manuel au lieu de celui calculé à partir de votre "
 "position."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Lever du soleil"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Coucher du soleil"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -392,14 +404,8 @@ msgstr "Ardoise"
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "Les commandes seront lancées au changement d’horaire"
 
-#~ msgid "Sunrise command"
-#~ msgstr "Commande du lever de soleil"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "La commande à lancer quand le soleil se lève"
-
-#~ msgid "Sunset command"
-#~ msgstr "Commande du coucher de soleil"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "La commande à lancer quand le soleil se couche"

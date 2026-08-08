@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2026-07-05 04:01+0000\n"
 "Last-Translator: grill-glitch <humangenerator@tutamail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -36,17 +36,17 @@ msgstr "背景"
 msgid "Appearance"
 msgstr "外观"
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 #, fuzzy
 #| msgid "Night Light"
 msgid "Night"
 msgstr "夜灯"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -62,17 +62,21 @@ msgstr "选择您要用的背景图片"
 msgid "Commands"
 msgstr "命令"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "运行命令"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "日出"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "日出命令"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "日落"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "日落命令"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -147,6 +151,14 @@ msgstr "手动计划"
 #: src/data/ui/TweaksPage.ui:63
 msgid "Use a manual schedule instead of the one computed from your location."
 msgstr "使用手动设置的时间代替从位置计算的时间。"
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "日出"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "日落"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -389,14 +401,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "随时间变化生成命令"
 
-#~ msgid "Sunrise command"
-#~ msgstr "日出命令"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "日出时生成此命令"
-
-#~ msgid "Sunset command"
-#~ msgstr "日落命令"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "日落时生成此命令"

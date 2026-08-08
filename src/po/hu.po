@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2025-08-26 06:01+0000\n"
 "Last-Translator: \"Benedek Vigh (冯白诺)\" <benedek.vigh@gmail.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/night-theme-"
@@ -34,17 +34,17 @@ msgstr "Hátterek"
 msgid "Appearance"
 msgstr "Megjelenés"
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 #, fuzzy
 #| msgid "Night Light"
 msgid "Night"
 msgstr "Éjszakai fény"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -60,17 +60,21 @@ msgstr "Válassza ki a háttérképet"
 msgid "Commands"
 msgstr "Parancsok"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Parancsok futtatása"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Napfelkelte"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "Napfelkelte parancs"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Napnyugta"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "Napnyugta parancs"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -147,6 +151,14 @@ msgstr "Kézi ütemezés"
 msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "Manuálisan beállított időpontok használata a földrajzi helyzet helyett."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Napfelkelte"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Napnyugta"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -388,14 +400,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "A parancsok az idő megváltozásakor lesznek végrehajtva"
 
-#~ msgid "Sunrise command"
-#~ msgstr "Napfelkelte parancs"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "A napfelkeltekor futtatandó parancs"
-
-#~ msgid "Sunset command"
-#~ msgstr "Napnyugta parancs"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "A napnyugtakor futtatandó parancs"

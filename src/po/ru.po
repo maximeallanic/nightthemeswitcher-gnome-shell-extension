@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2025-11-30 11:00+0000\n"
 "Last-Translator: Nurlan Musayev <nurlancik1@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/night-theme-"
@@ -39,17 +39,17 @@ msgstr "Фоны"
 msgid "Appearance"
 msgstr "Внешний вид"
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 #, fuzzy
 #| msgid "Night Light"
 msgid "Night"
 msgstr "Ночная Подсветка"
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -65,17 +65,21 @@ msgstr "Выбрать фоновое изображение"
 msgid "Commands"
 msgstr "Команды"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Выполнять команды"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Восход"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "Команда \"Восход солнца\""
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Закат"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "Команда \"Закат солнца\""
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -154,6 +158,14 @@ msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "Использовать расписание, указанное вручную, а не рассчитанное исходя из "
 "вашего местоположения."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Восход"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Закат"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -404,14 +416,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "Команды будут появляться при изменении времени"
 
-#~ msgid "Sunrise command"
-#~ msgstr "Команда \"Восход солнца\""
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "Команда к появлению на восходе"
-
-#~ msgid "Sunset command"
-#~ msgstr "Команда \"Закат солнца\""
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "Команда к появлению на закате"

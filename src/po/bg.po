@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2024-09-14 07:09+0000\n"
 "Last-Translator: Iliya Iliev <iliq123123@gmail.com>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/night-theme-"
@@ -33,15 +33,15 @@ msgstr "Фонове"
 msgid "Appearance"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 msgid "Night"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -57,17 +57,21 @@ msgstr "Избор на фоново изображение"
 msgid "Commands"
 msgstr "Команди"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "Изпълнение на команди"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "Изгрев"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Run commands"
+msgid "Sunrise commands"
+msgstr "Изпълнение на команди"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "Залез"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Run commands"
+msgid "Sunset commands"
+msgstr "Изпълнение на команди"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -142,6 +146,14 @@ msgstr "Ръчно зададено разписание"
 msgid "Use a manual schedule instead of the one computed from your location."
 msgstr ""
 "Използвайте ръчен график вместо този, изчислен от вашето местоположение."
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "Изгрев"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "Залез"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"

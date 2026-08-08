@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: 2024-06-03 15:09+0000\n"
 "Last-Translator: hugoalh <hugoalh@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional) <https://hosted.weblate.org/projects/"
@@ -34,15 +34,15 @@ msgstr "背景"
 msgid "Appearance"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 msgid "Night"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -58,17 +58,21 @@ msgstr "選擇您的背景圖片"
 msgid "Commands"
 msgstr "指令"
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr "執行指令"
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
-msgstr "日出"
+#: src/data/ui/CommandsPage.ui:22
+#, fuzzy
+#| msgid "Sunrise command"
+msgid "Sunrise commands"
+msgstr "日出指令"
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
-msgstr "日落"
+#: src/data/ui/CommandsPage.ui:27
+#, fuzzy
+#| msgid "Sunset command"
+msgid "Sunset commands"
+msgstr "日落指令"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -141,6 +145,14 @@ msgstr "手動排程"
 #: src/data/ui/TweaksPage.ui:63
 msgid "Use a manual schedule instead of the one computed from your location."
 msgstr "使用手動排程而不是根據你所在位置計算的時間。"
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr "日出"
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
+msgstr "日落"
 
 #: src/data/ui/TweaksPage.ui:107
 msgid "Automatic schedule offset"
@@ -379,14 +391,8 @@ msgstr ""
 #~ msgid "Commands will be spawned on time change"
 #~ msgstr "在日出貨日落時自動執行指令"
 
-#~ msgid "Sunrise command"
-#~ msgstr "日出指令"
-
 #~ msgid "The command to spawn at sunrise"
 #~ msgstr "在日出時自動執行的指令"
-
-#~ msgid "Sunset command"
-#~ msgstr "日落指令"
 
 #~ msgid "The command to spawn at sunset"
 #~ msgstr "在日落實自動執行指令"
