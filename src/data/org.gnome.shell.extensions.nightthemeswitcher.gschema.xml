@@ -28,8 +28,14 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <key name="sunrise" type="s">
       <default>""</default>
     </key>
+    <key name="sunrise-commands" type="as">
+      <default>[]</default>
+    </key>
     <key name="sunset" type="s">
       <default>""</default>
+    </key>
+    <key name="sunset-commands" type="as">
+      <default>[]</default>
     </key>
   </schema>
   <schema id="org.gnome.shell.extensions.nightthemeswitcher.time" path="/org/gnome/shell/extensions/nightthemeswitcher/time/">

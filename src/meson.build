@@ -40,6 +40,7 @@ preferences = [
   'preferences/AppearancePreview.js',
   'preferences/BackgroundButton.js',
   'preferences/ColorChooser.js',
+  'preferences/CommandsEditor.js',
   'preferences/CommandsPage.js',
   'preferences/ContributePage.js',
   'preferences/ShortcutButton.js',

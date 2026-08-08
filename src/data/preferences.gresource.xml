@@ -7,8 +7,10 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <gresource prefix="/org/gnome/Shell/Extensions/nightthemeswitcher/preferences">
     <file compressed="true" preprocess="xml-stripblanks">assets/preview-window-dark.svg</file>
     <file compressed="true" preprocess="xml-stripblanks">assets/preview-window-light.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-add-symbolic.svg">icons/add-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-code-symbolic.svg">icons/code-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-translate-symbolic.svg">icons/translate-symbolic.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-trash-symbolic.svg">icons/trash-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/apps/nightthemeswitcher-symbolic.svg">icons/nightthemeswitcher-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-appearance-symbolic.svg">icons/appearance-symbolic.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-commands-symbolic.svg">icons/commands-symbolic.svg</file>
@@ -19,6 +21,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <file compressed="true" preprocess="xml-stripblanks">ui/AppearanceChooser.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/AppearancePage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/BackgroundButton.ui</file>
+    <file compressed="true" preprocess="xml-stripblanks">ui/CommandsEditor.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/CommandsPage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/ContributePage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/ShortcutButton.ui</file>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: Jakub Steiner
+SPDX-License-Identifier: CC0-1.0
+-->
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="https://www.gtk.org/grappa" xmlns:ns3="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" ns1:rendering="symbolic" ns1:version="1" ns1:state-names="outline empty" ns1:state="outline" viewBox="0 0 16 16" preserveAspectRatio="xMidYMid meet" gpa:state="outline" ns0:state="outline" xmlns="http://www.w3.org/2000/svg">
+  <title>plus</title>
+  <path id="plus" fill="none" stroke="rgb(0,0,0)" stroke-width="1.100" stroke-linecap="round" stroke-linejoin="round" d="M 2 8 L 14 8 M 8 2 L 8 14" ns1:stroke-minwidth="25%" ns1:stroke-maxwidth="150%" class="transparent-fill foreground-stroke foreground-stroke" ns1:states="outline" data-stroke-mid="2.0" data-stroke-min="0.5" data-stroke-max="3.0"></path>
+  <metadata>
+    <rdf:rdf>
+      <work>
+        <license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+        <dc:creator>
+          <agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:bag>
+            <rdf:li>list-add add plus create</rdf:li>
+          </rdf:bag>
+        </dc:subject>
+      </work>
+    </rdf:rdf>
+  </metadata>
+</svg>

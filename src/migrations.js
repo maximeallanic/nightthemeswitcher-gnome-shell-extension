@@ -9,6 +9,7 @@ import Gio from "gi://Gio";
  */
 export function migrate(extension) {
   initializeAccentColorSettings(extension);
+  migrateCommandsSettings(extension);
 }
 
 /**
@@ -24,4 +25,25 @@ function initializeAccentColorSettings(extension) {
 
   if (accentColorSettings.get_string("night") === "unset")
     accentColorSettings.set_string("night", interfaceSettings.get_string("accent-color"));
+}
+
+/**
+ * Move the commands from single strings to arrays of strings.
+ * @param {ExtensionBase} extension The extension base class.
+ */
+function migrateCommandsSettings(extension) {
+  const commandsSettings = extension.getSettings(`${extension.metadata["settings-schema"]}.commands`);
+
+  const oldSunriseCommand = commandsSettings.get_string("sunrise");
+  const oldSunsetCommand = commandsSettings.get_string("sunset");
+
+  if (oldSunriseCommand) {
+    commandsSettings.set_strv("sunrise-commands", [oldSunriseCommand]);
+    commandsSettings.set_string("sunrise", "");
+  }
+
+  if (oldSunsetCommand) {
+    commandsSettings.set_strv("sunset-commands", [oldSunsetCommand]);
+    commandsSettings.set_string("sunset", "");
+  }
 }

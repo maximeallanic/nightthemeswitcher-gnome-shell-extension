@@ -33,9 +33,11 @@ export class CommandsSwitcher extends Switcher {
 
   #onTimeChanged(time) {
     if (time === Time.UNKNOWN) return;
-    const command = this.#settings.get_string(time === Time.DAY ? "sunrise" : "sunset");
-    if (!command) return;
-    GLib.spawn_async(null, ["sh", "-c", command], null, GLib.SpawnFlags.SEARCH_PATH, null);
-    debug.message(`Spawned ${time} command.`);
+    const commands = this.#settings.get_strv(time === Time.DAY ? "sunrise-commands" : "sunset-commands");
+    if (commands.length === 0) return;
+    commands.forEach((command) => {
+      GLib.spawn_async(null, ["sh", "-c", command], null, GLib.SpawnFlags.SEARCH_PATH, null);
+    });
+    debug.message(`Spawned ${time} commands.`);
   }
 }

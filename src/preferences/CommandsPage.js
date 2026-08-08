@@ -11,17 +11,31 @@ export class CommandsPage extends Adw.PreferencesPage {
       {
         GTypeName: "CommandsPage",
         Template: "resource:///org/gnome/Shell/Extensions/nightthemeswitcher/preferences/ui/CommandsPage.ui",
-        InternalChildren: ["enabled_switch", "sunrise_entry", "sunset_entry"],
+        InternalChildren: ["enabled_switch", "sunrise_commands_editor", "sunset_commands_editor"],
       },
       this,
     );
   }
 
-  constructor({ settings, ...params } = {}) {
+  constructor({ commandsSettings, ...params } = {}) {
     super(params);
 
-    settings.bind("enabled", this._enabled_switch, "active", Gio.SettingsBindFlags.DEFAULT);
-    settings.bind("sunrise", this._sunrise_entry, "text", Gio.SettingsBindFlags.DEFAULT);
-    settings.bind("sunset", this._sunset_entry, "text", Gio.SettingsBindFlags.DEFAULT);
+    commandsSettings.bind("enabled", this._enabled_switch, "active", Gio.SettingsBindFlags.DEFAULT);
+
+    this._sunrise_commands_editor.commands = commandsSettings.get_strv("sunrise-commands");
+    commandsSettings.connect("changed::sunrise-commands", () => {
+      this._sunrise_commands_editor.commands = commandsSettings.get_strv("sunrise-commands");
+    });
+    this._sunrise_commands_editor.connect("notify::commands", () => {
+      commandsSettings.set_strv("sunrise-commands", this._sunrise_commands_editor.commands);
+    });
+
+    this._sunset_commands_editor.commands = commandsSettings.get_strv("sunset-commands");
+    commandsSettings.connect("changed::sunset-commands", () => {
+      this._sunset_commands_editor.commands = commandsSettings.get_strv("sunset-commands");
+    });
+    this._sunset_commands_editor.connect("notify::commands", () => {
+      commandsSettings.set_strv("sunset-commands", this._sunset_commands_editor.commands);
+    });
   }
 }

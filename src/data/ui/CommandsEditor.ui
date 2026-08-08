@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: Night Theme Switcher Contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<interface domain="nightthemeswitcher@romainvigier.fr">
+  <template class="CommandsEditor" parent="AdwPreferencesGroup">
+    <child type="header-suffix">
+      <object class="GtkButton">
+        <style>
+          <class name="flat"/>
+        </style>
+        <signal name="clicked" handler="onAddButtonClicked"/>
+        <property name="child">
+          <object class="AdwButtonContent">
+            <property name="icon-name">nightthemeswitcher-add-symbolic</property>
+            <property name="label" translatable="yes">Add command</property>
+          </object>
+        </property>
+      </object>
+    </child>
+  </template>
+</interface>

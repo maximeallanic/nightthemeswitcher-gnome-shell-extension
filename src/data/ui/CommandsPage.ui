@@ -10,26 +10,21 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <property name="icon-name">nightthemeswitcher-commands-symbolic</property>
     <child>
       <object class="AdwPreferencesGroup">
-        <property name="title" translatable="yes">Run commands</property>
-        <property name="header-suffix">
-          <object class="GtkSwitch" id="enabled_switch">
-            <property name="valign">center</property>
-          </object>
-        </property>
         <child>
-          <object class="AdwEntryRow" id="sunrise_entry">
-            <property name="title" translatable="yes">Sunrise</property>
-            <property name="input-purpose">terminal</property>
-            <property name="attributes">0 -1 font-desc "Mono"</property>
+          <object class="AdwSwitchRow" id="enabled_switch">
+            <property name="title" translatable="yes">Run commands</property>
           </object>
         </child>
-        <child>
-          <object class="AdwEntryRow" id="sunset_entry">
-            <property name="title" translatable="yes">Sunset</property>
-            <property name="input-purpose">terminal</property>
-            <property name="attributes">0 -1 font-desc "Mono"</property>
-          </object>
-        </child>
+      </object>
+    </child>
+    <child>
+      <object class="CommandsEditor" id="sunrise_commands_editor">
+        <property name="title" translatable="yes">Sunrise commands</property>
+      </object>
+    </child>
+    <child>
+      <object class="CommandsEditor" id="sunset_commands_editor">
+        <property name="title" translatable="yes">Sunset commands</property>
       </object>
     </child>
   </template>

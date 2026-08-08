@@ -48,6 +48,7 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     const { AppearancePreview } = await import("./preferences/AppearancePreview.js");
     const { BackgroundButton } = await import("./preferences/BackgroundButton.js");
     const { ColorChooser } = await import("./preferences/ColorChooser.js");
+    const { CommandsEditor } = await import("./preferences/CommandsEditor.js");
     const { CommandsPage } = await import("./preferences/CommandsPage.js");
     const { ContributePage } = await import("./preferences/ContributePage.js");
     const { ShortcutButton } = await import("./preferences/ShortcutButton.js");
@@ -60,6 +61,7 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
     GObject.type_ensure(AppearancePreview);
     GObject.type_ensure(BackgroundButton);
     GObject.type_ensure(ColorChooser);
+    GObject.type_ensure(CommandsEditor);
     GObject.type_ensure(CommandsPage);
     GObject.type_ensure(ContributePage);
     GObject.type_ensure(ShortcutButton);
@@ -71,7 +73,7 @@ export default class NightThemeSwitcherPreferences extends ExtensionPreferences 
       new AppearancePage({
         accentColorSettings: this.getSettings(`${this.metadata["settings-schema"]}.accent-color`),
       }),
-      new CommandsPage({ settings: this.getSettings(`${this.metadata["settings-schema"]}.commands`) }),
+      new CommandsPage({ commandsSettings: this.getSettings(`${this.metadata["settings-schema"]}.commands`) }),
       new TweaksPage({
         locationSettings: this.getSettings(`${this.metadata["settings-schema"]}.location`),
         timeSettings: this.getSettings(`${this.metadata["settings-schema"]}.time`),
