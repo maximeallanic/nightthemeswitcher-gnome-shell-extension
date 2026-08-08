@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher 43\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2025-08-20 13:02+0000\n"
 "Last-Translator: Philip Goto <philip.goto@gmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/night-theme-"
@@ -57,6 +57,12 @@ msgstr "Achtergrond wijzigen"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "Kies een achtergrondafbeelding"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "Opdrachten uitvoeren"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -245,6 +251,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "Opdrachten"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "Opdrachten uitvoeren"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "

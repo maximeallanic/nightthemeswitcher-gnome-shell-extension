@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher 43\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2025-10-11 14:07+0000\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/night-theme-"
@@ -59,6 +59,12 @@ msgstr "Arka planı değiştir"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "Arka plan görüntünüzü seçin"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "Komutları yürüt"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -243,6 +249,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "Komutlar"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "Komutları yürüt"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "

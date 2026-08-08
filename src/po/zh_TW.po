@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2024-06-03 15:09+0000\n"
 "Last-Translator: hugoalh <hugoalh@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional) <https://hosted.weblate.org/projects/"
@@ -53,6 +53,12 @@ msgstr "變更背景"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "選擇您的背景圖片"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "執行指令"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -233,6 +239,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "指令"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "執行指令"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "

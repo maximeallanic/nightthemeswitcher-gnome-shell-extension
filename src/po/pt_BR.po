@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2024-05-02 22:07+0000\n"
 "Last-Translator: Fernando Lopes "
 "<118869201+plasmus777@users.noreply.github.com>\n"
@@ -56,6 +56,12 @@ msgstr "Mudar plano de fundo"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "Selecione a imagem do plano de fundo"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "Rodar comandos"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -240,6 +246,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "Comandos"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "Rodar comandos"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "

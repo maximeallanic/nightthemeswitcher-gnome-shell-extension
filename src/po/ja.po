@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2024-03-24 06:01+0000\n"
 "Last-Translator: citrus flavor "
 "<citrusflavor@users.noreply.hosted.weblate.org>\n"
@@ -55,6 +55,12 @@ msgstr "デスクトップ背景の変更"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "背景画像を選択してください"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "コマンドの実行"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -239,6 +245,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "コマンド"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "コマンドの実行"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "

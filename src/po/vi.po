@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2025-08-26 06:01+0000\n"
 "Last-Translator: NightOwlEyes <dohuytruc1922tlh@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/night-theme-"
@@ -51,6 +51,12 @@ msgstr "Thay đổi ảnh nền"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "Chọn hình nền của bạn"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "Chạy lệnh"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -235,6 +241,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "Lệnh"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "Chạy lệnh"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "

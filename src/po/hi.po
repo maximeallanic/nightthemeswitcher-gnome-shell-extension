@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2024-05-12 13:01+0000\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/night-theme-"
@@ -51,6 +51,12 @@ msgstr "पृष्ठभूमि बदलें"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "अपनी पृष्ठभूमि छवि चुनें"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "कमांड चलाएं"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -231,6 +237,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "कमांड"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "कमांड चलाएं"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "

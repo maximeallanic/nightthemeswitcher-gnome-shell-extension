@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-08 21:59+0200\n"
+"POT-Creation-Date: 2026-08-08 22:32+0200\n"
 "PO-Revision-Date: 2025-12-09 15:00+0000\n"
 "Last-Translator: \"Omer I.S.\" <omeritzicschwartz@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/night-theme-"
@@ -52,6 +52,12 @@ msgstr "שינוי רקע"
 #: src/data/ui/BackgroundButton.ui:27
 msgid "Select your background image"
 msgstr "נא לבחור את תמונת הרקע"
+
+#: src/data/ui/CommandsEditor.ui:17
+#, fuzzy
+#| msgid "Run commands"
+msgid "Add command"
+msgstr "הרצת פקודות"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -232,6 +238,18 @@ msgstr ""
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
 msgstr ""
+
+#: src/preferences/CommandsEditor.js:73
+#, fuzzy
+#| msgid "Commands"
+msgid "Command"
+msgstr "פקודות"
+
+#: src/preferences/CommandsEditor.js:88
+#, fuzzy
+#| msgid "Run commands"
+msgid "Remove command"
+msgstr "הרצת פקודות"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "
