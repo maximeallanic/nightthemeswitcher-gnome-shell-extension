@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-02 11:09+0200\n"
+"POT-Creation-Date: 2026-08-08 21:59+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,15 +29,15 @@ msgstr ""
 msgid "Appearance"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:28
+#: src/data/ui/AppearancePage.ui:29
 msgid "Day"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:39
+#: src/data/ui/AppearancePage.ui:41
 msgid "Night"
 msgstr ""
 
-#: src/data/ui/AppearancePage.ui:54
+#: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
 msgstr ""
 
@@ -53,16 +53,16 @@ msgstr ""
 msgid "Commands"
 msgstr ""
 
-#: src/data/ui/CommandsPage.ui:13
+#: src/data/ui/CommandsPage.ui:15
 msgid "Run commands"
 msgstr ""
 
-#: src/data/ui/CommandsPage.ui:21 src/data/ui/TweaksPage.ui:71
-msgid "Sunrise"
+#: src/data/ui/CommandsPage.ui:22
+msgid "Sunrise commands"
 msgstr ""
 
-#: src/data/ui/CommandsPage.ui:28 src/data/ui/TweaksPage.ui:86
-msgid "Sunset"
+#: src/data/ui/CommandsPage.ui:27
+msgid "Sunset commands"
 msgstr ""
 
 #: src/data/ui/ContributePage.ui:9
@@ -132,6 +132,14 @@ msgstr ""
 
 #: src/data/ui/TweaksPage.ui:63
 msgid "Use a manual schedule instead of the one computed from your location."
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:71
+msgid "Sunrise"
+msgstr ""
+
+#: src/data/ui/TweaksPage.ui:86
+msgid "Sunset"
 msgstr ""
 
 #: src/data/ui/TweaksPage.ui:107
