@@ -12,7 +12,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <property name="tooltip-text" translatable="yes">Change background</property>
     <property name="child">
       <object class="AdwButtonContent">
-        <property name="icon-name">document-open-symbolic</property>
+        <property name="icon-name">nightthemeswitcher-open-symbolic</property>
         <property name="can-shrink">True</property>
         <binding name="label">
           <closure type="gchararray" function="_getBackgroundFileName">
