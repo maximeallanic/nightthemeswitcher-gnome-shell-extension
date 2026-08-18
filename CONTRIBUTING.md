@@ -7,6 +7,9 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 You're welcome to contribute to the [code](#contributing-to-the-code) or to the [translations](#contributing-to-the-translations)!
 
+> [!warning] AI notice
+> Generative AI is a social and environmental nightmare. Don't use is to contribute to this project.
+
 ## Testing the extension
 
 ### Transfering to a virtual machine
