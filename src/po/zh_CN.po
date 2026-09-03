@@ -6,13 +6,15 @@
 # Romain Vigier <romain@romainvigier.fr>, 2022, 2024.
 # 0xarch <alanqa-ops@outlook.com>, 2024.
 # grill-glitch <humangenerator@tutamail.com>, 2026.
+# reducedradius <137701630+flytothehighest@users.noreply.github.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-08 22:32+0200\n"
-"PO-Revision-Date: 2026-07-05 04:01+0000\n"
-"Last-Translator: grill-glitch <humangenerator@tutamail.com>\n"
+"PO-Revision-Date: 2026-09-04 15:51+0000\n"
+"Last-Translator: reducedradius "
+"<137701630+flytothehighest@users.noreply.github.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/night-theme-switcher/extension/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -20,15 +22,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 
 #: src/data/ui/AppearanceChooser.ui:31
 msgid "Accent color"
-msgstr ""
+msgstr "强调色"
 
 #: src/data/ui/AppearanceChooser.ui:45
-#, fuzzy
-#| msgid "Backgrounds"
 msgid "Background"
 msgstr "背景"
 
@@ -59,10 +59,8 @@ msgid "Select your background image"
 msgstr "选择您要用的背景图片"
 
 #: src/data/ui/CommandsEditor.ui:17
-#, fuzzy
-#| msgid "Run commands"
 msgid "Add command"
-msgstr "运行命令"
+msgstr "添加命令"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -73,14 +71,10 @@ msgid "Run commands"
 msgstr "运行命令"
 
 #: src/data/ui/CommandsPage.ui:22
-#, fuzzy
-#| msgid "Sunrise command"
 msgid "Sunrise commands"
 msgstr "日出命令"
 
 #: src/data/ui/CommandsPage.ui:27
-#, fuzzy
-#| msgid "Sunset command"
 msgid "Sunset commands"
 msgstr "日落命令"
 
@@ -144,11 +138,11 @@ msgstr "使用手动设置的时间代替从位置计算的时间。"
 
 #: src/data/ui/TweaksPage.ui:24
 msgid "Latitude"
-msgstr ""
+msgstr "纬度"
 
 #: src/data/ui/TweaksPage.ui:40
 msgid "Longitude"
-msgstr ""
+msgstr "经度"
 
 #: src/data/ui/TweaksPage.ui:62
 msgid "Manual schedule"
