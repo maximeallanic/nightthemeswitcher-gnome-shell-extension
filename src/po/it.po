@@ -5,13 +5,14 @@
 # Romain Vigier <romain@romainvigier.fr>, 2022.
 # Andrea Brandi <git@andreabrandi.com>, 2022.
 # A-Panic <andreapanico1997@gmail.com>, 2025.
+# pingu <michelthg854@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: nightthemeswitcher@romainvigier.fr\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-08 22:32+0200\n"
-"PO-Revision-Date: 2025-11-17 16:51+0000\n"
-"Last-Translator: A-Panic <andreapanico1997@gmail.com>\n"
+"PO-Revision-Date: 2026-09-13 09:57+0000\n"
+"Last-Translator: pingu <michelthg854@gmail.com>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/night-theme-"
 "switcher/extension/it/>\n"
 "Language: it\n"
@@ -19,11 +20,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 
 #: src/data/ui/AppearanceChooser.ui:31
 msgid "Accent color"
-msgstr ""
+msgstr "Colore di accento"
 
 #: src/data/ui/AppearanceChooser.ui:45
 #, fuzzy
@@ -33,11 +34,11 @@ msgstr "Sfondi"
 
 #: src/data/ui/AppearancePage.ui:9
 msgid "Appearance"
-msgstr ""
+msgstr "Apparenza"
 
 #: src/data/ui/AppearancePage.ui:29
 msgid "Day"
-msgstr ""
+msgstr "Giorno"
 
 #: src/data/ui/AppearancePage.ui:41
 #, fuzzy
@@ -47,7 +48,7 @@ msgstr "Modalità notturna"
 
 #: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
-msgstr ""
+msgstr "Le impostazioni sono applicate quando l'estensione è abilitata."
 
 #: src/data/ui/BackgroundButton.ui:12
 msgid "Change background"
@@ -126,7 +127,7 @@ msgstr "pm"
 
 #: src/data/ui/TweaksPage.ui:9
 msgid "Tweaks"
-msgstr ""
+msgstr "Modifiche"
 
 #: src/data/ui/TweaksPage.ui:15
 #, fuzzy
@@ -145,11 +146,11 @@ msgstr ""
 
 #: src/data/ui/TweaksPage.ui:24
 msgid "Latitude"
-msgstr ""
+msgstr "Latitudine"
 
 #: src/data/ui/TweaksPage.ui:40
 msgid "Longitude"
-msgstr ""
+msgstr "Longitudine"
 
 #: src/data/ui/TweaksPage.ui:62
 msgid "Manual schedule"
@@ -193,17 +194,19 @@ msgstr "Scorciatoia da tastiera"
 
 #: src/modules/Timer.js:297
 msgid "Error while getting your location"
-msgstr ""
+msgstr "Un errore è accadute mentre cercavo la tua posizione"
 
 #: src/modules/Timer.js:298
 msgid ""
 "A manual schedule will be used. You can edit it or manually set your "
 "location in the preferences."
 msgstr ""
+"Un programma manuale verrà usato. Lo puoi modificare o impostare manualmente "
+"la tua posizione nelle impostazioni."
 
 #: src/modules/Timer.js:301
 msgid "Open Preferences"
-msgstr ""
+msgstr "Preferenze aperte"
 
 #: src/preferences/BackgroundButton.js:48
 msgid "This image format is not supported."
@@ -215,39 +218,39 @@ msgstr "Immagini"
 
 #: src/preferences/ColorChooser.js:41
 msgid "Blue"
-msgstr ""
+msgstr "Blu"
 
 #: src/preferences/ColorChooser.js:42
 msgid "Teal"
-msgstr ""
+msgstr "Verde acqua"
 
 #: src/preferences/ColorChooser.js:43
 msgid "Green"
-msgstr ""
+msgstr "Verde"
 
 #: src/preferences/ColorChooser.js:44
 msgid "Yellow"
-msgstr ""
+msgstr "Giallo"
 
 #: src/preferences/ColorChooser.js:45
 msgid "Orange"
-msgstr ""
+msgstr "Arancione"
 
 #: src/preferences/ColorChooser.js:46
 msgid "Red"
-msgstr ""
+msgstr "Rosso"
 
 #: src/preferences/ColorChooser.js:47
 msgid "Pink"
-msgstr ""
+msgstr "Rosa"
 
 #: src/preferences/ColorChooser.js:48
 msgid "Purple"
-msgstr ""
+msgstr "Viola"
 
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
-msgstr ""
+msgstr "Ardesia"
 
 #: src/preferences/CommandsEditor.js:73
 #, fuzzy
