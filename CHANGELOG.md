@@ -5,6 +5,30 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # Changelog
 
+## [84] - 2026-09-16
+
+### Added
+
+- Accent color switching
+- Manual location setting
+
+### Changed
+
+- Updated preferences window with improved visuals and more settings
+- Commands are now spawned asynchronously
+- Updated Chinese (Simplified Han script) translation by reducedradius
+- Updated Czech translation by @pavelbo
+- Updated Dutch translation by @Vistaus
+- Updated French translation
+- Updated Hebrew translation by @yarons
+- Updated Italian translation by pingu
+- Updated Indonesian translation by Frumentius Josopandojo
+- Updated Slovak translation by @dodog
+
+### Removed
+
+- Hidden color scheme setting
+
 ## [83] - 2026-07-20
 
 ### Changed
