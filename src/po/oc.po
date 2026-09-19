@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the Night Theme Switcher package.
-# Quentin PAGÈS <quentinantonin@free.fr>, 2022, 2024, 2025.
+# Quentin PAGÈS <quentinantonin@free.fr>, 2022, 2024, 2025, 2026.
 # Михайло Гончаров <honcharov.mykhaylo@gmail.com>, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: Night Theme Switcher\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-08 22:32+0200\n"
-"PO-Revision-Date: 2025-08-18 17:02+0000\n"
+"PO-Revision-Date: 2026-09-20 06:51+0000\n"
 "Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
 "Language-Team: Occitan <https://hosted.weblate.org/projects/night-theme-"
 "switcher/extension/oc/>\n"
@@ -17,35 +17,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 
 #: src/data/ui/AppearanceChooser.ui:31
 msgid "Accent color"
-msgstr ""
+msgstr "Color afortida"
 
 #: src/data/ui/AppearanceChooser.ui:45
-#, fuzzy
-#| msgid "Backgrounds"
 msgid "Background"
-msgstr "Rèireplans"
+msgstr "Rèireplan"
 
 #: src/data/ui/AppearancePage.ui:9
 msgid "Appearance"
-msgstr ""
+msgstr "Aparéncia"
 
 #: src/data/ui/AppearancePage.ui:29
 msgid "Day"
-msgstr ""
+msgstr "Jorn"
 
 #: src/data/ui/AppearancePage.ui:41
-#, fuzzy
-#| msgid "Night Light"
 msgid "Night"
-msgstr "Lutz nocturna"
+msgstr "Nuèch"
 
 #: src/data/ui/AppearancePage.ui:59
 msgid "Settings are applied when the extension is enabled."
-msgstr ""
+msgstr "Los paramètres son aplicats quand l'extension es activada."
 
 #: src/data/ui/BackgroundButton.ui:12
 msgid "Change background"
@@ -56,10 +52,8 @@ msgid "Select your background image"
 msgstr "Seleccionar l’imatge de rèireplan"
 
 #: src/data/ui/CommandsEditor.ui:17
-#, fuzzy
-#| msgid "Run commands"
 msgid "Add command"
-msgstr "Lançar de comandas"
+msgstr "Apondre una comanda"
 
 #: src/data/ui/CommandsPage.ui:9
 msgid "Commands"
@@ -70,16 +64,12 @@ msgid "Run commands"
 msgstr "Lançar de comandas"
 
 #: src/data/ui/CommandsPage.ui:22
-#, fuzzy
-#| msgid "Run commands"
 msgid "Sunrise commands"
-msgstr "Lançar de comandas"
+msgstr "Comandas a l'alba"
 
 #: src/data/ui/CommandsPage.ui:27
-#, fuzzy
-#| msgid "Run commands"
 msgid "Sunset commands"
-msgstr "Lançar de comandas"
+msgstr "Comandas a solelh colc"
 
 #: src/data/ui/ContributePage.ui:9
 msgid "Contribute"
@@ -124,27 +114,25 @@ msgstr "PM"
 
 #: src/data/ui/TweaksPage.ui:9
 msgid "Tweaks"
-msgstr ""
+msgstr "Ajustaments"
 
 #: src/data/ui/TweaksPage.ui:15
 msgid "Manual location"
-msgstr ""
+msgstr "Localizacion manuala"
 
 #: src/data/ui/TweaksPage.ui:16
-#, fuzzy
-#| msgid ""
-#| "Use a manual schedule instead of the one computed from your location."
 msgid "Use a manual location instead of system the location service."
 msgstr ""
-"Utilizar un orari manual a la plaça del calcul a partir de la localizacion."
+"Utilizar una localizacion manuala al luòc del servici de posicion del "
+"sistèma."
 
 #: src/data/ui/TweaksPage.ui:24
 msgid "Latitude"
-msgstr ""
+msgstr "Latitud"
 
 #: src/data/ui/TweaksPage.ui:40
 msgid "Longitude"
-msgstr ""
+msgstr "Longitud"
 
 #: src/data/ui/TweaksPage.ui:62
 msgid "Manual schedule"
@@ -189,17 +177,19 @@ msgstr "Acorchi de clavièr"
 
 #: src/modules/Timer.js:297
 msgid "Error while getting your location"
-msgstr ""
+msgstr "Error de recuperacion de vòstra posicion"
 
 #: src/modules/Timer.js:298
 msgid ""
 "A manual schedule will be used. You can edit it or manually set your "
 "location in the preferences."
 msgstr ""
+"Un orari manual serà emplegat. Lo podètz cambiar o indicar vòstre "
+"localizacion manualament dins las preferéncias."
 
 #: src/modules/Timer.js:301
 msgid "Open Preferences"
-msgstr ""
+msgstr "Dobrir las preferéncias"
 
 #: src/preferences/BackgroundButton.js:48
 msgid "This image format is not supported."
@@ -211,51 +201,47 @@ msgstr "Fichièrs imatge"
 
 #: src/preferences/ColorChooser.js:41
 msgid "Blue"
-msgstr ""
+msgstr "Blau"
 
 #: src/preferences/ColorChooser.js:42
 msgid "Teal"
-msgstr ""
+msgstr "Sarcèla"
 
 #: src/preferences/ColorChooser.js:43
 msgid "Green"
-msgstr ""
+msgstr "Verd"
 
 #: src/preferences/ColorChooser.js:44
 msgid "Yellow"
-msgstr ""
+msgstr "Jaune"
 
 #: src/preferences/ColorChooser.js:45
 msgid "Orange"
-msgstr ""
+msgstr "Irange"
 
 #: src/preferences/ColorChooser.js:46
 msgid "Red"
-msgstr ""
+msgstr "Roge"
 
 #: src/preferences/ColorChooser.js:47
 msgid "Pink"
-msgstr ""
+msgstr "Ròse"
 
 #: src/preferences/ColorChooser.js:48
 msgid "Purple"
-msgstr ""
+msgstr "Violet"
 
 #: src/preferences/ColorChooser.js:49
 msgid "Slate"
-msgstr ""
+msgstr "Gris de lausa"
 
 #: src/preferences/CommandsEditor.js:73
-#, fuzzy
-#| msgid "Commands"
 msgid "Command"
-msgstr "Comandas"
+msgstr "Comanda"
 
 #: src/preferences/CommandsEditor.js:88
-#, fuzzy
-#| msgid "Run commands"
 msgid "Remove command"
-msgstr "Lançar de comandas"
+msgstr "Levar la comanda"
 
 #~ msgid ""
 #~ "Background switching is handled by the Shell, these settings allow you to "
