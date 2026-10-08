@@ -116,6 +116,7 @@ export class Timer extends GObject.Object {
   }
 
   manuallyOverrideTime(time) {
+    debug.message(`Manually overriding time to ${time}…`);
     this.#preventTimeChangeUntilIdentical = false;
     this.time = time;
     this.#preventTimeChangeUntilIdentical = true;
@@ -228,7 +229,7 @@ export class Timer extends GObject.Object {
       Shell.ActionMode.NORMAL | Shell.ActionMode.OVERVIEW,
       () => {
         const time = this.time === Time.NIGHT ? Time.DAY : Time.NIGHT;
-        this.time = time;
+        this.manuallyOverrideTime(time);
       },
     );
     debug.message("Added keybinding.");
