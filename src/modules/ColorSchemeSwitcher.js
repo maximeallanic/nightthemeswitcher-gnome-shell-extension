@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import Gio from "gi://Gio";
+import GObject from "gi://GObject";
 
 import * as debug from "../debug.js";
 
@@ -15,9 +16,8 @@ import { Switcher } from "./Switcher.js";
  */
 export class ColorSchemeSwitcher extends Switcher {
   #interfaceSettings;
+  #interfaceSettingsConnection;
   #timer;
-
-  #settingsConnections = [];
 
   /**
    * @param {object} params Params object.
@@ -45,21 +45,25 @@ export class ColorSchemeSwitcher extends Switcher {
 
   #connectSettings() {
     debug.message("Connecting Color Scheme Switcher to settings...");
-    this.#settingsConnections.push({
-      settings: this.#interfaceSettings,
-      id: this.#interfaceSettings.connect("changed::color-scheme", this.#onSystemColorSchemeChanged.bind(this)),
-    });
+    this.#interfaceSettingsConnection = this.#interfaceSettings.connect(
+      "changed::color-scheme",
+      this.#onSystemColorSchemeChanged.bind(this),
+    );
   }
 
   #disconnectSettings() {
-    this.#settingsConnections.forEach(({ settings, id }) => settings.disconnect(id));
-    this.#settingsConnections = [];
+    this.#interfaceSettings.disconnect(this.#interfaceSettingsConnection);
+    this.#interfaceSettingsConnection = undefined;
     debug.message("Disconnected Color Scheme Switcher from settings.");
   }
 
   #onTimeChanged(time) {
     const colorScheme = time === Time.NIGHT ? ColorScheme.PREFER_DARK : ColorScheme.DEFAULT;
+    if (this.#interfaceSettingsConnection)
+      GObject.signal_handler_block(this.#interfaceSettings, this.#interfaceSettingsConnection);
     this.#interfaceSettings.set_string("color-scheme", colorScheme);
+    if (this.#interfaceSettingsConnection)
+      GObject.signal_handler_unblock(this.#interfaceSettings, this.#interfaceSettingsConnection);
   }
 
   #onSystemColorSchemeChanged() {
