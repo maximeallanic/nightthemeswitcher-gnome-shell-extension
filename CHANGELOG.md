@@ -7,8 +7,11 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ## [84] - 2026-09-16
 
+This version adds support for GNOME 51 and removes support for GNOME 50.
+
 ### Added
 
+- GNOME 51 support
 - Accent color switching
 - Manual location setting
 
@@ -27,6 +30,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ### Removed
 
+- GNOME 50 support
 - Hidden color scheme setting
 
 ## [83] - 2026-07-20
