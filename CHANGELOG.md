@@ -5,6 +5,16 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # Changelog
 
+## [85] - 2026-10-08
+
+## Changed
+
+- Updated Occitan translation by @quenty_occitania
+
+### Fixed
+
+- Keyboard shortcut only worked once
+
 ## [84] - 2026-09-16
 
 This version adds support for GNOME 51 and removes support for GNOME 50.
