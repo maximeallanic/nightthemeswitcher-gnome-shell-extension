@@ -7,7 +7,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ## [85] - 2026-10-08
 
-## Changed
+### Changed
 
 - Updated Occitan translation by @quenty_occitania
 
