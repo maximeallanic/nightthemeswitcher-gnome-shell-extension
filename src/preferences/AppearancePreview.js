@@ -13,6 +13,7 @@ import { AccentColor } from "../enums/AccentColor.js";
 import { ColorScheme } from "../enums/ColorScheme.js";
 
 Gio._promisify(Gly.Loader.prototype, "load_async", "load_finish");
+Gio._promisify(Gly.Image.prototype, "next_frame_async", "next_frame_finish");
 
 const PREVIEW_HEIGHT = 200;
 
@@ -145,7 +146,8 @@ export class AppearancePreview extends Gtk.Widget {
     try {
       const loader = new Gly.Loader({ file: Gio.File.new_for_uri(this.backgroundUri) });
       const image = await loader.load_async(null);
-      this.#backgroundTexture = GlyGtk4.frame_get_texture(image.next_frame());
+      const frame = await image.next_frame_async(null);
+      this.#backgroundTexture = GlyGtk4.frame_get_texture(frame);
     } catch (e) {
       console.error(e);
     }
