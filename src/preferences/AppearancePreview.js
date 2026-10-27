@@ -5,6 +5,7 @@ import Gdk from "gi://Gdk";
 import Gio from "gi://Gio";
 import Gly from "gi://Gly";
 import GlyGtk4 from "gi://GlyGtk4";
+import GnomeBG from "gi://GnomeBG";
 import GObject from "gi://GObject";
 import Graphene from "gi://Graphene";
 import Gsk from "gi://Gsk";
@@ -14,6 +15,7 @@ import { ColorScheme } from "../enums/ColorScheme.js";
 
 Gio._promisify(Gly.Loader.prototype, "load_async", "load_finish");
 Gio._promisify(Gly.Image.prototype, "next_frame_async", "next_frame_finish");
+Gio._promisify(GnomeBG.BGSlideShow.prototype, "load_async", "load_finish");
 
 const PREVIEW_HEIGHT = 200;
 
@@ -144,7 +146,21 @@ export class AppearancePreview extends Gtk.Widget {
 
   async #updateBackgroundTexture() {
     try {
-      const loader = new Gly.Loader({ file: Gio.File.new_for_uri(this.backgroundUri) });
+      const backgroundFile = Gio.File.new_for_uri(this.backgroundUri);
+
+      const extractFirstImageOfSlideshow = async (file) => {
+        const slideshow = GnomeBG.BGSlideShow.new(file.get_path());
+        await slideshow.load_async(null);
+        const imageFilePath = slideshow.get_slide(0, -1, -1)[4];
+        return Gio.File.new_for_path(imageFilePath);
+      };
+
+      const contentType = Gio.content_type_guess(backgroundFile.get_basename(), null)[0];
+      const imageFile = Gio.content_type_equals(contentType, "application/xml")
+        ? await extractFirstImageOfSlideshow(backgroundFile)
+        : backgroundFile;
+
+      const loader = new Gly.Loader({ file: imageFile });
       const image = await loader.load_async(null);
       const frame = await image.next_frame_async(null);
       this.#backgroundTexture = GlyGtk4.frame_get_texture(frame);
