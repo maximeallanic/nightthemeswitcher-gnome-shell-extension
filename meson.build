@@ -3,7 +3,7 @@
 
 project(
   'nightthemeswitcher',
-  version: '85',
+  version: '86',
   license: ['GPL-3.0-or-later', 'CC-BY-SA-4.0'],
   meson_version: '>= 0.56.0',
 )

@@ -5,6 +5,12 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # Changelog
 
+## [86] - 2026-10-27
+
+### Fixed
+
+- GlyGTK4 is not used anymore, as the bindings are not installed by default in Debian and derivatives
+
 ## [85] - 2026-10-08
 
 ### Changed
