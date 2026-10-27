@@ -7,18 +7,18 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <gresource prefix="/org/gnome/Shell/Extensions/nightthemeswitcher/preferences">
     <file compressed="true" preprocess="xml-stripblanks">assets/preview-window-dark.svg</file>
     <file compressed="true" preprocess="xml-stripblanks">assets/preview-window-light.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-add-symbolic.svg">icons/add-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-code-symbolic.svg">icons/code-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-open-symbolic.svg">icons/open-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-translate-symbolic.svg">icons/translate-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-trash-symbolic.svg">icons/trash-symbolic.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-add.svg">icons/add.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-code.svg">icons/code.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-open.svg">icons/open.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-translate.svg">icons/translate.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/actions/nightthemeswitcher-trash.svg">icons/trash.svg</file>
     <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/apps/nightthemeswitcher-symbolic.svg">icons/nightthemeswitcher-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-appearance-symbolic.svg">icons/appearance-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-commands-symbolic.svg">icons/commands-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-contribute-symbolic.svg">icons/contribute-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-day-symbolic.svg">icons/day-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-night-symbolic.svg">icons/night-symbolic.svg</file>
-    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-tweaks-symbolic.svg">icons/tweaks-symbolic.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-appearance.svg">icons/appearance.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-commands.svg">icons/commands.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-contribute.svg">icons/contribute.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-day.svg">icons/day.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-night.svg">icons/night.svg</file>
+    <file compressed="true" preprocess="xml-stripblanks" alias="icons/scalable/categories/nightthemeswitcher-tweaks.svg">icons/tweaks.svg</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/AppearanceChooser.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/AppearancePage.ui</file>
     <file compressed="true" preprocess="xml-stripblanks">ui/BackgroundButton.ui</file>

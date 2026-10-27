@@ -7,7 +7,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <template class="ContributePage" parent="AdwPreferencesPage">
     <property name="name">contribute</property>
     <property name="title" translatable="yes">Contribute</property>
-    <property name="icon-name">nightthemeswitcher-contribute-symbolic</property>
+    <property name="icon-name">nightthemeswitcher-contribute</property>
     <child>
       <object class="AdwPreferencesGroup">
         <child>
@@ -40,7 +40,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
         <child>
           <object class="AdwActionRow">
             <property name="title" translatable="yes">View the code and report issues</property>
-            <property name="icon-name">nightthemeswitcher-code-symbolic</property>
+            <property name="icon-name">nightthemeswitcher-code</property>
             <property name="activatable-widget">gitlab_button</property>
             <child>
               <object class="GtkLinkButton" id="gitlab_button">
@@ -53,7 +53,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
         <child>
           <object class="AdwActionRow">
             <property name="title" translatable="yes">Contribute to the translation</property>
-            <property name="icon-name">nightthemeswitcher-translate-symbolic</property>
+            <property name="icon-name">nightthemeswitcher-translate</property>
             <property name="activatable-widget">weblate_button</property>
             <child>
               <object class="GtkLinkButton" id="weblate_button">

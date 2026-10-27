@@ -7,7 +7,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <template class="CommandsPage" parent="AdwPreferencesPage">
     <property name="name">commands</property>
     <property name="title" translatable="yes">Commands</property>
-    <property name="icon-name">nightthemeswitcher-commands-symbolic</property>
+    <property name="icon-name">nightthemeswitcher-commands</property>
     <child>
       <object class="AdwPreferencesGroup">
         <child>

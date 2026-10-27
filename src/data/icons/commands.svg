@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: Jakub Steiner
+SPDX-License-Identifier: CC0-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:gpa="https://www.gtk.org/grappa" gpa:version="1" viewBox="0 0 16 16">
+  <rect gpa:stroke-minwidth="25%" gpa:stroke-maxwidth="150%" x="1" y="2" width="14" height="12" rx="2.88695" ry="2.88695" gpa:fill="none" gpa:stroke="foreground" stroke-width="2.000" stroke-linecap="round" stroke-linejoin="round"></rect>
+  <path gpa:fill="none" gpa:stroke="foreground" stroke-width="2.000" gpa:stroke-minwidth="25%" gpa:stroke-maxwidth="150%" stroke-linecap="round" stroke-linejoin="round" d="M 4 5 L 7 8 L 4 11"></path>
+</svg>

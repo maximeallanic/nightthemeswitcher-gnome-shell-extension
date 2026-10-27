@@ -86,7 +86,7 @@ export class CommandsEditor extends Adw.PreferencesGroup {
 
     const removeButton = new Gtk.Button({
       tooltipText: _("Remove command"),
-      iconName: "nightthemeswitcher-trash-symbolic",
+      iconName: "nightthemeswitcher-trash",
       valign: Gtk.Align.CENTER,
       cssClasses: ["circular", "flat"],
     });

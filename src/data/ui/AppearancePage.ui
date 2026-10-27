@@ -7,7 +7,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <template class="AppearancePage" parent="AdwPreferencesPage">
     <property name="name">appearance</property>
     <property name="title" translatable="yes">Appearance</property>
-    <property name="icon-name">nightthemeswitcher-appearance-symbolic</property>
+    <property name="icon-name">nightthemeswitcher-appearance</property>
     <child>
       <object class="AdwPreferencesGroup">
         <child>
@@ -27,7 +27,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
                   <object class="AdwViewStackPage">
                     <property name="name">day</property>
                     <property name="title" translatable="yes">Day</property>
-                    <property name="icon-name">nightthemeswitcher-day-symbolic</property>
+                    <property name="icon-name">nightthemeswitcher-day</property>
                     <property name="child">
                       <object class="AppearanceChooser" id="day_appearance_chooser">
                         <property name="color-scheme">default</property>
@@ -39,7 +39,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
                   <object class="AdwViewStackPage">
                     <property name="name">night</property>
                     <property name="title" translatable="yes">Night</property>
-                    <property name="icon-name">nightthemeswitcher-night-symbolic</property>
+                    <property name="icon-name">nightthemeswitcher-night</property>
                     <property name="child">
                       <object class="AppearanceChooser" id="night_appearance_chooser">
                         <property name="color-scheme">prefer-dark</property>

@@ -13,7 +13,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
         <signal name="clicked" handler="onAddButtonClicked"/>
         <property name="child">
           <object class="AdwButtonContent">
-            <property name="icon-name">nightthemeswitcher-add-symbolic</property>
+            <property name="icon-name">nightthemeswitcher-add</property>
             <property name="label" translatable="yes">Add command</property>
           </object>
         </property>

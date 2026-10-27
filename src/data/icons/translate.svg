@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: Jakub Steiner
+SPDX-License-Identifier: CC0-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:gpa="https://www.gtk.org/grappa" gpa:version="1" viewBox="0 0 16 16">
+  <path gpa:fill="none" gpa:stroke="foreground" stroke-width="2.000" gpa:stroke-minwidth="25%" gpa:stroke-maxwidth="150%" stroke-linecap="round" stroke-linejoin="round" d="M 13 3 L 3 3 C 1.89543045 3, 1 3.89543056, 1 5 L 1 11 C 1 12.1045694, 1.89543045 13, 3 13 L 13 13 C 14.1045694 13, 15 12.1045694, 15 11 L 15 5 C 15 3.89543056, 14.1045694 3, 13 3 Z"></path>
+  <path gpa:fill="none" gpa:stroke="foreground" stroke-width="1.000" gpa:stroke-minwidth="25%" gpa:stroke-maxwidth="200%" stroke-linecap="round" stroke-linejoin="round" d="M 3.85530186 9.49272537 L 7.0927453 9.49272537 M 3.49164438 10.4749336 L 5.44228411 5.52030945 L 7.4709487 10.4749336 M 10.5241385 8.51034451 C 11.0474243 9.35591984, 11.6685247 10.0867987, 12.5517244 10.5103455 M 11.027586 6.51034498 L 11 5.55862093 M 9.51724148 6.51034498 L 12.5379314 6.51034498 Q 12.2206898 10.4965515, 9.53103447 10.5103455"></path>
+</svg>

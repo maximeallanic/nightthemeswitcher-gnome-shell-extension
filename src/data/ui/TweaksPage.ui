@@ -7,7 +7,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <template class="TweaksPage" parent="AdwPreferencesPage">
     <property name="name">tweaks</property>
     <property name="title" translatable="yes">Tweaks</property>
-    <property name="icon-name">nightthemeswitcher-tweaks-symbolic</property>
+    <property name="icon-name">nightthemeswitcher-tweaks</property>
     <child>
       <object class="AdwPreferencesGroup">
         <child>
