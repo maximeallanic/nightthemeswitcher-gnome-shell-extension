@@ -4,7 +4,6 @@
 import Gdk from "gi://Gdk";
 import Gio from "gi://Gio";
 import Gly from "gi://Gly";
-import GlyGtk4 from "gi://GlyGtk4";
 import GnomeBG from "gi://GnomeBG";
 import GObject from "gi://GObject";
 import Graphene from "gi://Graphene";
@@ -163,7 +162,14 @@ export class AppearancePreview extends Gtk.Widget {
       const loader = new Gly.Loader({ file: imageFile });
       const image = await loader.load_async(null);
       const frame = await image.next_frame_async(null);
-      this.#backgroundTexture = GlyGtk4.frame_get_texture(frame);
+
+      this.#backgroundTexture = Gdk.MemoryTexture.new(
+        frame.get_width(),
+        frame.get_height(),
+        frame.get_memory_format(),
+        frame.get_buf_bytes(),
+        frame.get_stride(),
+      );
     } catch (e) {
       console.error(e);
     }
