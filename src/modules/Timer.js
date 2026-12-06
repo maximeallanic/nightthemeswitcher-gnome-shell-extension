@@ -11,6 +11,7 @@ import Shell from "gi://Shell";
 import { gettext as _ } from "resource:///org/gnome/shell/extensions/extension.js";
 import { layoutManager, messageTray, wm } from "resource:///org/gnome/shell/ui/main.js";
 import * as MessageTray from "resource:///org/gnome/shell/ui/messageTray.js";
+import { getLoginManager } from "resource:///org/gnome/shell/misc/loginManager.js";
 
 import * as debug from "../debug.js";
 
@@ -25,6 +26,9 @@ import { Time } from "../enums/Time.js";
  * to a manual schedule if the location services are disabled or if the user
  * forced the manual schedule in the preferences.
  */
+/** The longest the timer sleeps: a clock set by hand or by NTP is noticed within this many seconds. */
+const MAX_SLEEP_SECONDS = 900;
+
 export class Timer extends GObject.Object {
   #locationSettings;
   #timeSettings;
@@ -35,6 +39,9 @@ export class Timer extends GObject.Object {
   #cancellable = null;
   #previousKeybinding = null;
   #timeTimeoutId = null;
+  #syncIdleId = null;
+  #loginManager = null;
+  #localtimeMonitor = null;
   #geoclue = null;
   #geoclueLocationConnectionId = null;
   #preventTimeChangeUntilIdentical = false;
@@ -169,20 +176,89 @@ export class Timer extends GObject.Object {
     debug.message("Disconnected Timer from settings.");
   }
 
+  // The time of day only changes when the clock crosses the sunrise or the sunset, so one timer is armed for the next
+  // of the two instead of recomputing every second. GLib timers run on the monotonic clock, which stops during a
+  // suspend: the timer is therefore re-armed after a resume and when the sunrise, the sunset or the time zone
+  // changes, and it never sleeps longer than MAX_SLEEP_SECONDS (a clock set by hand, a day with a DST change).
   #trackTime() {
     debug.message("Watching for time change...");
-    this.#timeTimeoutId = GLib.timeout_add_seconds(GLib.PRIORITY_DEFAULT, 1, () => {
-      this.time = this.#computeTime();
-      return GLib.SOURCE_CONTINUE;
-    });
+    this.#loginManager = getLoginManager();
+    this.#loginManager.connectObject("prepare-for-sleep", (_manager, aboutToSuspend) => {
+      if (!aboutToSuspend) this.#queueSync();
+    }, this);
+    try {
+      this.#localtimeMonitor = Gio.File.new_for_path("/etc/localtime").monitor_file(Gio.FileMonitorFlags.NONE, null);
+      this.#localtimeMonitor.connect("changed", () => this.#queueSync());
+    } catch (e) {
+      console.warn(`[${NTS.metadata.name}] Unable to watch the time zone: ${e.message}`);
+    }
+    this.#settingsConnections.push(
+      {
+        settings: this.#timeSettings,
+        id: this.#timeSettings.connect("changed::sunrise", () => this.#queueSync()),
+      },
+      {
+        settings: this.#timeSettings,
+        id: this.#timeSettings.connect("changed::sunset", () => this.#queueSync()),
+      },
+    );
+    this.#armTimer();
   }
 
   #untrackTime() {
+    this.#loginManager?.disconnectObject(this);
+    this.#loginManager = null;
+    this.#localtimeMonitor?.cancel();
+    this.#localtimeMonitor = null;
+    if (this.#syncIdleId) {
+      GLib.Source.remove(this.#syncIdleId);
+      this.#syncIdleId = null;
+    }
+    this.#disarmTimer();
+    debug.message("Stopped watching for time change.");
+  }
+
+  /** Recomputes the time once the current batch of changes is over (sunrise and sunset are written one after the other). */
+  #queueSync() {
+    if (this.#syncIdleId) return;
+    this.#syncIdleId = GLib.idle_add(GLib.PRIORITY_DEFAULT, () => {
+      this.#syncIdleId = null;
+      this.time = this.#computeTime();
+      this.#armTimer();
+      return GLib.SOURCE_REMOVE;
+    });
+  }
+
+  #armTimer() {
+    this.#disarmTimer();
+    const seconds = Math.min(this.#secondsToNextChange(), MAX_SLEEP_SECONDS);
+    this.#timeTimeoutId = GLib.timeout_add(GLib.PRIORITY_DEFAULT, Math.ceil(seconds * 1000) + 50, () => {
+      this.#timeTimeoutId = null;
+      this.time = this.#computeTime();
+      this.#armTimer();
+      return GLib.SOURCE_REMOVE;
+    });
+  }
+
+  #disarmTimer() {
     if (this.#timeTimeoutId) {
       GLib.Source.remove(this.#timeTimeoutId);
       this.#timeTimeoutId = null;
     }
-    debug.message("Stopped watching for time change.");
+  }
+
+  /** Seconds of wall-clock time until the clock next crosses the sunrise or the sunset (Infinity if they are equal). */
+  #secondsToNextChange() {
+    const sunrise = this.#timeSettings.get_double("sunrise");
+    const sunset = this.#timeSettings.get_double("sunset");
+    if (sunrise === sunset) return Infinity;
+    const datetime = GLib.DateTime.new_now_local();
+    const hour = datetime.get_hour() + datetime.get_minute() / 60 + datetime.get_second() / 3600;
+    const untilNext = (boundary) => {
+      const hours = (((boundary - hour) % 24) + 24) % 24;
+      return hours > 0 ? hours : 24;
+    };
+    return Math.min(untilNext(sunrise), untilNext(sunset)) * 3600;
   }
 
   #trackLocation() {
