@@ -102,11 +102,14 @@ export class Timer extends GObject.Object {
 
     if (this.#preventTimeChangeUntilIdentical) return;
 
+    // The first time computed (at enable, from UNKNOWN) is not a change the user sees happen: it is the state the
+    // session starts in, so it gets no screen transition.
+    const isFirstTime = this.#time === Time.UNKNOWN;
     this.#time = time;
     debug.message(`Time changed to ${time}.`);
 
     const isMonitorFullscreen = layoutManager.monitors.some((monitor) => monitor.inFullscreen);
-    if (this.#timeSettings.get_boolean("fullscreen-transition") || !isMonitorFullscreen) {
+    if (!isFirstTime && (this.#timeSettings.get_boolean("fullscreen-transition") || !isMonitorFullscreen)) {
       try {
         layoutManager.screenTransition.run();
       } catch {}
